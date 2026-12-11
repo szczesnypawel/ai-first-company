@@ -5,7 +5,7 @@
   "version": "2026-10-13",
   "licence": "Data: CC BY 4.0, Paweł Szczęsny, ai-first.company",
   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 88,
+  "count": 89,
   "rows": [
     {
       "id": "acemoglu-share-exposed",
@@ -1677,6 +1677,25 @@
       "quote": "FY organic growth guidance revised to -5.5% to -6.0%",
       "caveat": "The £300 million figure is from the site's case page, which cites the 20-F; it was not re-located in the filing text in this session. WPP did not blame the decline on AI and has not published a return on the platform.",
       "study": "",
+      "reviewed": "2026-10-13"
+    },
+    {
+      "id": "alliance-time-not-accuracy",
+      "url": "https://www.ai-first.company/evidence/studies/llm-support-in-rheumatology-diagnosis/",
+      "claim": "In a randomised trial, doctors using a certified AI diagnosis aid took 94 seconds per case, against 206 seconds with their usual resources, and named the right diagnosis first no more often.",
+      "value": 94,
+      "low": null,
+      "high": null,
+      "unit": "seconds per case with the AI aid (206 with usual resources)",
+      "population": "82 doctors at seven hospitals in Germany and Norway, three written cases of rare rheumatic diseases, October 2025 to February 2026",
+      "kind": "Measured in a study",
+      "design": "experiment",
+      "line": "Time freed",
+      "source": "Kremer et al. (2026). Certified large language model-based diagnostic decision support in rheumatology: the ALLIANCE multicentre randomised controlled trial. medRxiv preprint, posted 2 September 2026 (not peer-reviewed).",
+      "source_url": "https://doi.org/10.64898/2026.08.29.26361715",
+      "quote": "Certified LLM-based diagnostic support did not improve diagnostic accuracy compared with conventional resources, but substantially reduced case-processing time and improved perceived support quality.",
+      "caveat": "The time saved came with no gain in accuracy: help raised the share of right first diagnoses by about the same amount in both groups (adjusted odds ratio 0.99, likely range 0.45 to 2.19). When the aid’s top suggestion was wrong, doctors took it and ended with a wrong diagnosis 95% of the time. Three written cases; a preprint, not peer-reviewed.",
+      "study": "https://www.ai-first.company/evidence/studies/llm-support-in-rheumatology-diagnosis/",
       "reviewed": "2026-10-13"
     }
   ]

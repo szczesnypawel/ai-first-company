@@ -2,10 +2,10 @@
   "name": "Checks of widely repeated AI figures against their primary sources",
   "description": "Figures about AI that are often quoted, each checked against the source it is credited to, one row per claim. Each row gives the claim as it is usually repeated, the verdict, why, the sentence to cite instead, the sources and, where traced, how the claim travelled from its origin.",
   "url": "https://www.ai-first.company/evidence/claim-checks/",
-  "version": "2026-11-11",
+  "version": "2026-12-11",
   "licence": "Data: CC BY 4.0, Paweł Szczęsny, ai-first.company",
   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 31,
+  "count": 34,
   "rows": [
     {
       "id": "gartner-30-percent-genai-abandoned-after-poc",
@@ -105,6 +105,249 @@
         }
       ],
       "reviewed": "2026-10-20"
+    },
+    {
+      "id": "gartner-40-percent-agentic-ai-projects-cancelled",
+      "url": "https://www.ai-first.company/evidence/claim-checks/gartner-40-percent-agentic-ai-projects-cancelled/",
+      "title": "“40% of agentic AI projects fail (Gartner)”",
+      "claim": "40% of agentic AI projects fail, according to Gartner, based on a poll of more than 3,400 organizations.",
+      "verdict": "Needs correcting",
+      "summary": "The figure is Gartner’s: a forecast, made in June 2025, that “over 40%” of agentic AI projects will be cancelled by the end of 2027. Gartner published no method, no sample and no meaning of “canceled”. Repeats turn the forecast into a failure rate, and some present a poll of 3,412 webinar attendees as its basis. That poll asked about investment in agentic AI, not about cancelled projects. The deadline has not passed, so no one can yet say whether the forecast came true.",
+      "correct": "In June 2025, Gartner, which sells research and advice to IT leaders, predicted that “over 40% of agentic AI projects will be canceled by the end of 2027, due to escalating costs, unclear business value or inadequate risk controls”. Gartner published no method for this forecast, and it is not a count of failed projects.",
+      "figure_kind": "Forecast",
+      "scope": "Agentic AI projects cancelled by the end of 2027, as a lower limit (“over 40%”). It is what Gartner expected in June 2025, not a count.",
+      "published_by": [
+        "Gartner"
+      ],
+      "source_year": "2025",
+      "studies": [
+        "command-line-coding-agents-microsoft"
+      ],
+      "sources": [
+        {
+          "label": "Gartner (25 June 2025). Gartner Predicts Over 40% of Agentic AI Projects Will Be Canceled by End of 2027. Press release.",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+        },
+        {
+          "label": "Sbeglia Nin (27 June 2025). Gartner: More than 40% of agentic AI projects will fail by 2027. RCR Wireless News.",
+          "url": "https://rcrwireless.com/20250627/business/agentic-ai-gartner"
+        },
+        {
+          "label": "AI Automation Global (23 March 2026). AI Agent Pilot Purgatory: Why 40% of Projects Fail. Blog.",
+          "url": "https://aiautomationglobal.com/blog/ai-agent-pilot-purgatory-40-percent-fail-2026"
+        },
+        {
+          "label": "Optimove (April 2026). Gartner: 40% of agentic AI projects will fail, making humans indispensable. MarTech, sponsored content.",
+          "url": "https://martech.org/gartner-40-of-agentic-ai-projects-will-fail-making-humans-indispensable/"
+        },
+        {
+          "label": "McKay (19 June 2026). Why 40% of Agentic AI Projects Fail in Consulting Firms. Enterprise DNA blog.",
+          "url": "https://enterprisedna.co/resources/blog/consulting-agentic-ai-project-failure-rates/"
+        },
+        {
+          "label": "Naveh (10 December 2026). AI has a forward-deployed engineering problem. The AI Innovator.",
+          "url": "https://theaiinnovator.com/ai-has-a-forward-deployed-engineering-problem/"
+        },
+        {
+          "label": "Bacudo (23 November 2026). Most firms ditch agentic AI projects over unclear value. IT Brief UK. Report of a SnapLogic survey run by 3GEM.",
+          "url": "https://itbrief.co.uk/story/most-firms-ditch-agentic-ai-projects-over-unclear-value"
+        },
+        {
+          "label": "CDO Magazine (19 November 2026). SnapLogic survey finds enterprises abandon agentic AI projects over unclear business value. Methodology of the same survey.",
+          "url": "https://www.cdomagazine.tech/aiml/snaplogic-survey-finds-enterprises-abandon-agentic-ai-projects-over-unclear-business-value"
+        },
+        {
+          "label": "Gartner (2026). Hype Cycle for Agentic AI. Article citing the 2026 Gartner CIO and Technology Executive Survey.",
+          "url": "https://www.gartner.com/en/articles/hype-cycle-for-agentic-ai"
+        },
+        {
+          "label": "Gartner (2026). CIO Planning for 2027: How to Close the AI Ambition Gap. Article citing the 2027 Gartner CIO and Technology Executive Survey.",
+          "url": "https://www.gartner.com/en/articles/cio-planning-for-2027"
+        },
+        {
+          "label": "Demirer, Musolff and Yang (2026). Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools. NBER Working Paper 35275.",
+          "url": "https://www.nber.org/papers/w35275"
+        }
+      ],
+      "lineage": [
+        {
+          "id": "gartner-2025",
+          "date": "2025-06-25",
+          "who": "Gartner",
+          "kind": "press-release",
+          "kind_label": "Press release",
+          "url": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+          "archive": "https://web.archive.org/web/20250628093454/https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+          "wording": "Over 40% of agentic AI projects will be canceled by the end of 2027, due to escalating costs, unclear business value or inadequate risk controls, according to Gartner, Inc.",
+          "change": "Origin. A forecast credited to Gartner as a whole, released ahead of a Gartner conference. The release gives no method, no sample and no meaning of “canceled”. The poll of 3,412 webinar attendees in the same release asked about investment in agentic AI, and the release does not link it to the 40%."
+        },
+        {
+          "id": "rcrwireless-2025",
+          "date": "2025-06-27",
+          "who": "RCR Wireless News (Catherine Sbeglia Nin)",
+          "kind": "press",
+          "kind_label": "Press",
+          "url": "https://rcrwireless.com/20250627/business/agentic-ai-gartner",
+          "archive": "https://web.archive.org/web/20261211193347/https://rcrwireless.com/20250627/business/agentic-ai-gartner",
+          "wording": "Gartner: More than 40% of agentic AI projects will fail by 2027",
+          "change": "In the headline, “will be canceled” becomes “will fail”. “By the end of 2027” becomes “by 2027”. The body of the article still says “cancelled” and quotes the release."
+        },
+        {
+          "id": "aiautomationglobal-2026",
+          "date": "2026-03-23",
+          "who": "AI Automation Global",
+          "kind": "vendor",
+          "kind_label": "Vendor",
+          "url": "https://aiautomationglobal.com/blog/ai-agent-pilot-purgatory-40-percent-fail-2026",
+          "archive": "https://web.archive.org/web/20261008184234/https://aiautomationglobal.com/blog/ai-agent-pilot-purgatory-40-percent-fail-2026",
+          "wording": "Gartner’s 40% cancellation prediction is not a distant forecast — it is already happening.",
+          "change": "The forecast is presented as something already under way. No data is given. The headline reads “Why 40% of Projects Fail”, in the present tense, and “over” is dropped."
+        },
+        {
+          "id": "martech-2026",
+          "date": "2026-04",
+          "who": "MarTech (Optimove)",
+          "kind": "vendor",
+          "kind_label": "Vendor",
+          "url": "https://martech.org/gartner-40-of-agentic-ai-projects-will-fail-making-humans-indispensable/",
+          "archive": "https://web.archive.org/web/20261211193405/https://martech.org/gartner-40-of-agentic-ai-projects-will-fail-making-humans-indispensable/",
+          "wording": "That is a prediction from Gartner published in June 2025, based on a poll of more than 3,400 organizations actively investing in the technology.",
+          "change": "A basis is added. The poll of 3,412 webinar attendees becomes “more than 3,400 organizations actively investing”, and the forecast is said to rest on it. Gartner’s release does neither. The headline says “will fail”. The piece is sponsored content by a marketing software vendor."
+        },
+        {
+          "id": "enterprisedna-2026",
+          "date": "2026-06-19",
+          "who": "Enterprise DNA (Sam McKay)",
+          "kind": "vendor",
+          "kind_label": "Vendor",
+          "url": "https://enterprisedna.co/resources/blog/consulting-agentic-ai-project-failure-rates/",
+          "archive": "https://web.archive.org/web/20261211193425/https://enterprisedna.co/resources/blog/consulting-agentic-ai-project-failure-rates/",
+          "wording": "Forty percent of agentic AI projects will fail by 2028.",
+          "change": "The deadline moves from the end of 2027 to 2028, and “canceled” becomes “fail”. Later in the post the forecast becomes “Gartner’s 40% failure rate”, and readers are told “you’re in the 40% that fail”."
+        },
+        {
+          "id": "aiinnovator-2026",
+          "date": "2026-12-10",
+          "who": "The AI Innovator (Yoav Naveh)",
+          "kind": "press",
+          "kind_label": "Press",
+          "url": "https://theaiinnovator.com/ai-has-a-forward-deployed-engineering-problem/",
+          "archive": "https://web.archive.org/web/20261211193533/https://theaiinnovator.com/ai-has-a-forward-deployed-engineering-problem/",
+          "wording": "Gartner has predicted that more than 40% of agentic AI projects will be canceled by the end of 2027, citing escalating costs, uncertain business value and insufficient risk controls.",
+          "change": "A recent repeat that keeps the forecast as a forecast, with its deadline and causes. The next sentence calls it “That forecast”. Eighteen months after the release, the figure is still quoted with no method."
+        }
+      ],
+      "reviewed": "2026-12-11"
+    },
+    {
+      "id": "companies-rehire-after-ai-layoffs",
+      "url": "https://www.ai-first.company/evidence/claim-checks/companies-rehire-after-ai-layoffs/",
+      "title": "“55% of employers regret their AI layoffs, and a hiring reversal has begun (Forrester)”",
+      "claim": "55% of employers regret laying off workers because of AI, and a hiring reversal has begun, according to Forrester.",
+      "verdict": "Needs correcting",
+      "summary": "The 55% is from a survey of 1,163 senior leaders commissioned by Orgvue, which sells workforce planning software, in early 2025. It is 55% of the 39% who said they had made staff redundant because of AI, so about one in five of the leaders asked. The survey asked whether the redundancies were the wrong decision, not whether anyone was rehired. Later repeats credit Forrester, whose report is for paying clients only.",
+      "correct": "In an online survey commissioned by Orgvue, which sells workforce planning software, 1,163 senior leaders at large organizations in eight countries answered in February and March 2025. 39% said they had made employees redundant because of AI, and 55% of those said they had made the wrong decision about those redundancies. The figures are leaders’ own answers, and the survey did not ask about rehiring.",
+      "figure_kind": "Self-reported",
+      "scope": "",
+      "published_by": [
+        "Orgvue"
+      ],
+      "source_year": "2025",
+      "studies": [
+        "young-workers-in-ai-exposed-jobs"
+      ],
+      "sources": [
+        {
+          "label": "Orgvue (spring 2025). Human-first, machine enhanced: From optimism to pragmatism in AI-driven workforce transformation. Report on a survey of 1,163 business leaders, run by Vitreous World.",
+          "url": "https://www.orgvue.com/content/uploads/sites/2/2025/05/Orgvue-AI-and-Workforce-Transformation-eBook-Spring-2025-FULL.pdf"
+        },
+        {
+          "label": "Orgvue (29 April 2025). 55% of businesses admit wrong decisions in making employees redundant when bringing AI into the workforce. Press release.",
+          "url": "https://www.orgvue.com/news/55-of-businesses-admit-wrong-decisions-in-making-employees-redundant-when-bringing-ai-into-the-workforce/"
+        },
+        {
+          "label": "Forrester (2025). Predictions 2026: The Future Of Work. Report for paying clients; not read for this check.",
+          "url": "https://www.forrester.com/report/predictions-2026-the-future-of-work/RES185020"
+        },
+        {
+          "label": "Summers (12 November 2025). Predictions 2026: The Workforce Muddles Through Ambient Disruption. Forrester blog.",
+          "url": "https://www.forrester.com/blogs/future-of-work-predictions-2026-whats-coming-for-work-and-the-workforce/"
+        },
+        {
+          "label": "Robert Half (2026). Labor market outlook through year-end 2026: 4 trends to prepare for. Source of the 32% figure.",
+          "url": "https://www.roberthalf.com/us/en/insights/research/midyear-labor-market-outlook-and-emerging-trends"
+        },
+        {
+          "label": "SHL (2026). Talent Mobility at Work in 2026. Report on a survey of 2,036 workers in the US and UK, run by Propeller Insights. Source of the 19.1% figure.",
+          "url": "https://www.shl.com/assets/premium-content/talent-mobility-at-work-in-2026-report-en-v3.pdf"
+        },
+        {
+          "label": "Hong (9 November 2026). ‘AI rebounding’: Nearly 20% of U.S. workers replaced by AI are being asked back. Fortune.",
+          "url": "https://fortune.com/2026/11/09/ai-rebounding-20-us-workers-replaced-higher-pay-job-security/"
+        },
+        {
+          "label": "Cline and Kaymak (9 November 2026). Job Finding and Unemployment in the Age of AI. Federal Reserve Bank of Cleveland, Economic Commentary 2026-26.",
+          "url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai"
+        }
+      ],
+      "lineage": [
+        {
+          "id": "orgvue-2025",
+          "date": "2025-04-29",
+          "who": "Orgvue",
+          "kind": "press-release",
+          "kind_label": "Press release",
+          "url": "https://www.orgvue.com/news/55-of-businesses-admit-wrong-decisions-in-making-employees-redundant-when-bringing-ai-into-the-workforce/",
+          "archive": "https://web.archive.org/web/20250522232241/https://www.orgvue.com/news/55-of-businesses-admit-wrong-decisions-in-making-employees-redundant-when-bringing-ai-into-the-workforce/",
+          "wording": "Annual research released today by Orgvue, the organizational design and planning software platform, reveals that 39% of business leaders made employees redundant as a result of deploying AI. Of those, 55% admit they made wrong decisions about those redundancies.",
+          "change": "Origin. An online survey of 1,163 senior leaders at large organizations in eight countries, February–March 2025. The 55% is a share of the 39% who made AI redundancies. The question was about a wrong decision, not about rehiring."
+        },
+        {
+          "id": "techradar-2025",
+          "date": "2025-04-29",
+          "who": "TechRadar Pro (Craig Hale)",
+          "kind": "press",
+          "kind_label": "Press",
+          "url": "https://www.techradar.com/pro/over-half-of-uk-businesses-who-replaced-workers-with-ai-regret-their-decision",
+          "archive": "https://web.archive.org/web/20250429193326/https://www.techradar.com/pro/over-half-of-uk-businesses-who-replaced-workers-with-ai-regret-their-decision",
+          "wording": "According to organizational planning platform Orgvue, two in five (39%) UK businesses made redundancies due to their AI adoption and hopes for the technology, however more than half (55%) of them are now admitted those redundancy decisions were wrong.",
+          "change": "The eight-country figures become “UK businesses”. In Orgvue’s report the UK figures are 34% and 50%. The headline turns “wrong decisions” into “regret”."
+        },
+        {
+          "id": "register-2025",
+          "date": "2025-10-29",
+          "who": "The Register",
+          "kind": "press",
+          "kind_label": "Press",
+          "url": "https://www.theregister.com/2025/10/29/forrester_ai_rehiring/",
+          "archive": "https://web.archive.org/web/20251029142136/https://www.theregister.com/2025/10/29/forrester_ai_rehiring/",
+          "wording": "Forrester's analysis found that using AI for financially driven layoffs can backfire: 55 percent of employers regret laying off workers because of AI.",
+          "change": "The figure is credited to Forrester’s Predictions 2026 report, which only paying clients can read. “Of those” is dropped: 55% of the leaders who cut staff becomes 55% of “employers”. The article sets it next to Forrester’s forecast that half of AI layoffs will be reversed."
+        },
+        {
+          "id": "inc-2026",
+          "date": "2026-07",
+          "who": "Inc. (Bruce Crumley)",
+          "kind": "press",
+          "kind_label": "Press",
+          "url": "https://www.inc.com/bruce-crumley/55-percent-of-leaders-regret-ai-layoffs-and-a-major-hiring-reversal-has-begun/91380901",
+          "archive": "",
+          "wording": "55 Percent of Leaders Regret AI Layoffs—and a Major Hiring Reversal Has Begun",
+          "change": "The regret figure is joined to rehiring. Forrester expected half of AI-attributed layoffs “to be quietly reversed”; the headline says a reversal “has begun”. The article credits a Forrester “survey of leaders”, which no public source describes."
+        },
+        {
+          "id": "ibtimes-2026",
+          "date": "2026-09-10",
+          "who": "IBTimes UK (Stephanie Cruz)",
+          "kind": "press",
+          "kind_label": "Press",
+          "url": "https://www.ibtimes.co.uk/ai-layoffs-costly-rehiring-wave-research-1819029",
+          "archive": "https://web.archive.org/web/20260910194356/https://www.ibtimes.co.uk/ai-layoffs-costly-rehiring-wave-research-1819029",
+          "wording": "The AI boomerang: Cost-cutting layoffs are reversing, with 55% rehiring within six months, showing AI's limits.",
+          "change": "The 55% becomes a share of companies “rehiring within six months”. Neither Orgvue nor any other source in the chain gives that. The text calls Orgvue’s figure an independent match for Forrester’s, though Orgvue published it six months earlier."
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "us-small-businesses-using-ai",
@@ -983,6 +1226,102 @@
         }
       ],
       "reviewed": "2026-10-20"
+    },
+    {
+      "id": "challenger-ai-job-cuts",
+      "url": "https://www.ai-first.company/evidence/claim-checks/challenger-ai-job-cuts/",
+      "title": "“AI was blamed for 28% of US layoffs in November 2026 (Challenger)”",
+      "claim": "AI was blamed for 28% of US layoffs in November 2026, and for 142,393 job cuts so far this year, according to Challenger, Gray & Christmas.",
+      "verdict": "Needs correcting",
+      "summary": "The numbers are in Challenger’s November 2026 report: employers cited AI for 20,992 of 75,321 announced job cuts, or 28%, and for 142,393 from January to November. They are cuts that companies announced, some planned to run until 2030, not layoffs that happened in the month. Challenger files each cut under one reason and counts it as AI whenever AI is mentioned, so the figure records the reasons employers gave.",
+      "correct": "In its November 2026 report, the outplacement firm Challenger, Gray & Christmas counted 75,321 job cuts announced by US-based employers. AI was the reason given for 20,992 of them (28%), and for 142,393 (about 21%) of the 692,510 announced from January to November. Challenger counts a cut as AI when the employer mentions AI, even if “there may be other reasons at play”, so these are employers’ stated reasons for planned cuts, not a measure of jobs lost to AI.",
+      "figure_kind": "Company statement",
+      "scope": "Job cuts that US-based employers announced in November 2026 (and January to November 2026), each filed under the reason the employer gave. A count of announced plans and stated reasons, not of jobs lost or of what caused the cuts.",
+      "published_by": [
+        "Challenger, Gray & Christmas"
+      ],
+      "source_year": "2026",
+      "studies": [
+        "us-census-ai-use-by-firms",
+        "firm-data-on-ai-four-countries"
+      ],
+      "sources": [
+        {
+          "label": "Challenger, Gray & Christmas (3 December 2026). Challenger Report, November 2026: job cut announcement report. PDF.",
+          "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf"
+        },
+        {
+          "label": "Alexis (3 December 2026). AI-related job cuts resurge in November. CFO Dive. The only source found for Challenger’s counting rule.",
+          "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/"
+        },
+        {
+          "label": "Emergent News Desk (3 December 2026). AI Blamed for 28% of US November Layoffs, Up 160% YTD. Emergent.",
+          "url": "https://emergent.sh/news/ai-blamed-28-us-november-layoffs-up-160-ytd"
+        },
+        {
+          "label": "The Decoder (7 December 2026). More US companies are blaming AI for layoffs, though economic conditions remain the top driver.",
+          "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/"
+        },
+        {
+          "label": "OECD (1 December 2026). The employment impact of AI: Evidence from the 2026 OECD AI Surveys of Employers and Workers. OECD Publishing, Paris. Read through an archived copy, as the OECD site blocks automated access.",
+          "url": "https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en/full-report.html"
+        },
+        {
+          "label": "Bonney, Breaux, Dinlersoz, Foster, Haltiwanger and Pande (April 2026). The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks. US Census Bureau, CES-WP-26-25; also NBER Working Paper 35141.",
+          "url": "https://www2.census.gov/library/working-papers/2026/adrm/ces/CES-WP-26-25.pdf"
+        },
+        {
+          "label": "US Bureau of Labor Statistics (1 December 2026). Job Openings and Labor Turnover — October 2026. News release.",
+          "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm"
+        }
+      ],
+      "lineage": [
+        {
+          "id": "challenger-2026",
+          "date": "2026-12-03",
+          "who": "Challenger, Gray & Christmas",
+          "kind": "research",
+          "kind_label": "Research",
+          "url": "https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf",
+          "archive": "https://web.archive.org/web/20261204060233/https://www.challengergray.com/wp-content/uploads/2026/12/Challenger-Report-November-2026.pdf",
+          "wording": "Artificial Intelligence (AI) was cited for 20,992 cuts in November, or 28% of the total, up from 1,265 in October. … AI has been cited for 142,393 job cuts so far in 2026, approximately 21% of all cuts and up 160% from the 54,694 attributed to AI through November 2025.",
+          "change": "Origin. The firm tallies job cuts that US-based employers announce and lists them by the reason given. Each cut has one reason, and the reasons add up to the total. The report says “cited”. It gives no note on how a reason is chosen."
+        },
+        {
+          "id": "cfodive-2026",
+          "date": "2026-12-03",
+          "who": "CFO Dive (Alexei Alexis)",
+          "kind": "press",
+          "kind_label": "Press",
+          "url": "https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+          "archive": "https://web.archive.org/web/20261204004227/https://www.cfodive.com/news/ai-related-job-cuts-resurge-november-layoffs/876337/",
+          "wording": "AI-related cuts accounted for 28% of the latest monthly tally. … The firm classifies AI-related job cuts based on public statements by companies and their executives, including in interviews and earnings calls. “There may be other reasons at play, but if it’s mentioned, we count it as AI,” Challenger said.",
+          "change": "The counting rule appears, in a quote from Andy Challenger that is not in the report: a cut counts as AI if AI is mentioned, even with other reasons. The article sets the figure against an OECD survey of employers."
+        },
+        {
+          "id": "emergent-2026",
+          "date": "2026-12-03",
+          "who": "Emergent",
+          "kind": "vendor",
+          "kind_label": "Vendor",
+          "url": "https://emergent.sh/news/ai-blamed-28-us-november-layoffs-up-160-ytd",
+          "archive": "https://web.archive.org/web/20261211193402/https://emergent.sh/news/ai-blamed-28-us-november-layoffs-up-160-ytd",
+          "wording": "AI Blamed for 28% of US November Layoffs, Up 160% YTD",
+          "change": "In the headline, “cited” becomes “Blamed” and announced job cuts become “Layoffs”. The article below keeps “cited”. Emergent sells an AI tool for building apps."
+        },
+        {
+          "id": "decoder-2026",
+          "date": "2026-12-07",
+          "who": "The Decoder",
+          "kind": "press",
+          "kind_label": "Press",
+          "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+          "archive": "https://web.archive.org/web/20261211193423/https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+          "wording": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver … Challenger counted 142,393 job cuts that employers attributed to AI through November 2026, up 160 percent from the same period a year earlier.",
+          "change": "The year’s figure is repeated as cuts “employers attributed to AI”. The headline turns it into companies “blaming AI for layoffs”. Later pages relay this article, with headlines such as “US employers blamed AI for 20,992 job cuts”."
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "pwc-15-7-trillion-by-2030",

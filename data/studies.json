@@ -2,11 +2,56 @@
   "name": "Studies of AI at work, with how each was done",
   "description": "The studies the practices and assessments rest on, one row per study. Each row gives the main result, the authors, year and publication, how the study was done, whether it was peer-reviewed, who took part and where, and the practices it supports or limits.",
   "url": "https://www.ai-first.company/evidence/studies/",
-  "version": "2026-10-25",
+  "version": "2026-12-11",
   "licence": "Data: CC BY 4.0, Paweł Szczęsny, ai-first.company",
   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 55,
+  "count": 67,
   "rows": [
+    {
+      "id": "job-postings-and-ai-new-york-fed",
+      "url": "https://www.ai-first.company/evidence/studies/job-postings-and-ai-new-york-fed/",
+      "title": "Job postings show no distinct AI-driven fall in hiring: US data",
+      "headline": "Postings for AI-exposed occupations fell relative to others, but the fall began before ChatGPT and levelled off after 2023. Postings for junior and senior roles in exposed occupations moved broadly in parallel.",
+      "authors": "Audoly, Guerin and Topa",
+      "year": 2026,
+      "paper": "Do Job Postings Show Early Labor-Market Effects of AI?",
+      "source": "Federal Reserve Bank of New York, Liberty Street Economics, 14 May 2026",
+      "doi": "10.59576/lse.20260514",
+      "source_url": "https://libertystreeteconomics.newyorkfed.org/2026/05/do-job-postings-show-early-labor-market-effects-of-ai/",
+      "design": "Data analysis",
+      "design_note": "The authors took US online job postings and compared, quarter by quarter, how postings changed for occupations with high and low AI exposure before and after ChatGPT was released in late 2022. They did the same for junior and senior roles.",
+      "peer_reviewed": false,
+      "sample": "US online job postings collected by Lightcast from company career pages, job boards and listing sites, and US employment by occupation for 2024.",
+      "setting": "United States, before and after the release of ChatGPT in late 2022.",
+      "practices_supported": [],
+      "practices_limited": [
+        "keep-entry-level-learning-tasks"
+      ],
+      "reviewed": "2026-12-11"
+    },
+    {
+      "id": "cfo-survey-ai-productivity-paradox",
+      "url": "https://www.ai-first.company/evidence/studies/cfo-survey-ai-productivity-paradox/",
+      "title": "Finance chiefs see bigger AI productivity gains than their revenue shows",
+      "headline": "Executives reported that AI raised output per worker in 2025 by 1.67% in small firms and 2.10% in large ones. The gain implied by the changes in revenue and staff they put down to AI was smaller: 0.6% in 2025, with 1.8% expected for 2026. On average, AI changed employment very little.",
+      "authors": "Baslandze, Edwards, Graham, McClure, Sparks, Meyer, Waddell and Weitz",
+      "year": 2026,
+      "paper": "Artificial Intelligence, Productivity, and the Workforce: Evidence From Corporate Executives",
+      "source": "Journal of Finance: Insights and Perspectives, 1(1) (October 2026); earlier NBER Working Paper 34984",
+      "doi": "10.1002/jfi2.70004",
+      "source_url": "https://onlinelibrary.wiley.com/doi/10.1002/jfi2.70004",
+      "design": "Survey",
+      "design_note": "Finance chiefs answered questions on AI in The CFO Survey, run by Duke University and the Federal Reserve Banks of Richmond and Atlanta, at the end of 2025. Extra financial executives reached through FEI, Nasdaq and Duke University alumni answered a second survey. The authors compared the gain in output per worker that executives reported with the gain implied by the changes in revenue and staff they put down to AI.",
+      "peer_reviewed": true,
+      "sample": "734 senior financial executives, most of them chief financial officers, at US firms in 48 states and every major private non-farm industry. Large firms are those with 500 or more employees.",
+      "setting": "United States; firms of all sizes. Results for 2025, expectations for 2026, and expected changes in staff mix up to 2028.",
+      "practices_supported": [
+        "measure-time-saved-against-a-baseline",
+        "measure-shipped-work-not-activity"
+      ],
+      "practices_limited": [],
+      "reviewed": "2026-12-11"
+    },
     {
       "id": "ai-tutor-without-guardrails",
       "url": "https://www.ai-first.company/evidence/studies/ai-tutor-without-guardrails/",
@@ -75,7 +120,8 @@
       "sample": "16 experienced open-source developers working on 246 real tasks. The 2026 follow-up had 57 developers and more than 800 tasks.",
       "setting": "Mature open-source software projects the developers had worked on for years, with AI tools available in early 2025.",
       "practices_supported": [
-        "measure-time-saved-against-a-baseline"
+        "measure-time-saved-against-a-baseline",
+        "measure-shipped-work-not-activity"
       ],
       "practices_limited": [],
       "reviewed": "2026-10-17"
@@ -100,7 +146,7 @@
         "run-two-tracks-automate-and-augment"
       ],
       "practices_limited": [],
-      "reviewed": "2026-10-17"
+      "reviewed": "2026-12-11"
     },
     {
       "id": "young-workers-in-ai-exposed-jobs",
@@ -145,7 +191,8 @@
       "practices_supported": [
         "measure-time-saved-against-a-baseline",
         "start-with-one-costly-process",
-        "give-ai-assistance-to-newer-staff-first"
+        "give-ai-assistance-to-newer-staff-first",
+        "give-customers-a-route-to-a-person"
       ],
       "practices_limited": [
         "keep-entry-level-learning-tasks"
@@ -269,6 +316,28 @@
       "reviewed": "2026-10-13"
     },
     {
+      "id": "ai-exposure-and-job-finding-cleveland-fed",
+      "url": "https://www.ai-first.company/evidence/studies/ai-exposure-and-job-finding-cleveland-fed/",
+      "title": "Unemployed people from AI-exposed jobs take longer to find work: US survey data",
+      "headline": "Unemployment of 23–54-year-olds rose roughly 1 percentage point more in the most AI-exposed occupations than in the least exposed. The cause was slower job finding: the monthly chance of an unemployed person finding a job fell about 6 percentage points more. People in work were not leaving their jobs faster.",
+      "authors": "Cline and Kaymak",
+      "year": 2026,
+      "paper": "Job Finding and Unemployment in the Age of AI",
+      "source": "Federal Reserve Bank of Cleveland, Economic Commentary 2026-26, 9 November 2026",
+      "doi": "10.26509/frbc-ec-202626",
+      "source_url": "https://www.clevelandfed.org/publications/economic-commentary/2026/ec-202626-job-finding-and-unemployment-in-the-age-of-ai",
+      "design": "Data analysis",
+      "design_note": "The authors followed the same people from one month to the next in the official US labour-force survey. They compared unemployment, finding a job and leaving a job in 2015–2019 with the years after ChatGPT, across occupations ranked by how much of their work AI can do.",
+      "peer_reviewed": false,
+      "sample": "Civilians aged 23–54 in the Current Population Survey, which interviews about 60,000 US households a month. 923 occupations sorted into 20 equal groups by AI exposure.",
+      "setting": "United States. Before ChatGPT: January 2015 to December 2019. After: May 2025 to April 2026 for unemployment, January 2024 to April 2026 for moves into and out of work.",
+      "practices_supported": [
+        "keep-entry-level-learning-tasks"
+      ],
+      "practices_limited": [],
+      "reviewed": "2026-12-11"
+    },
+    {
       "id": "who-captures-ai-coding-gains",
       "url": "https://www.ai-first.company/evidence/studies/who-captures-ai-coding-gains/",
       "title": "Across 160,097 developers, experienced programmers gained from AI coding tools and early-career ones did not",
@@ -336,6 +405,30 @@
       "reviewed": "2026-10-17"
     },
     {
+      "id": "writing-code-vs-shipping-code",
+      "url": "https://www.ai-first.company/evidence/studies/writing-code-vs-shipping-code/",
+      "title": "AI coding tools raised code output far more than software released",
+      "headline": "Autocomplete raised commits, the units in which developers save code changes, by 30%. Interactive agents raised them by 180% and autonomous agents by 240%. Further along the chain the gain shrank: 80% more projects and 30% more releases.",
+      "authors": "Demirer, Musolff and Yang",
+      "year": 2026,
+      "paper": "Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools",
+      "source": "NBER Working Paper 35275 (May 2026, revised September 2026)",
+      "doi": "10.3386/w35275",
+      "source_url": "https://www.nber.org/papers/w35275",
+      "design": "Data analysis",
+      "design_note": "The authors combined developers’ public activity on GitHub with records of their AI use. They compared developers after they started using each kind of AI coding tool with similar developers who had not started yet, and checked the result against four app marketplaces.",
+      "peer_reviewed": false,
+      "sample": "More than 500,000 developers on GitHub, plus four major software marketplaces.",
+      "setting": "Software development worldwide, across three generations of AI coding tools: autocomplete, interactive coding agents and autonomous coding agents.",
+      "practices_supported": [
+        "measure-time-saved-against-a-baseline",
+        "redesign-the-workflow",
+        "measure-shipped-work-not-activity"
+      ],
+      "practices_limited": [],
+      "reviewed": "2026-12-11"
+    },
+    {
       "id": "copilot-field-experiment-66-firms",
       "url": "https://www.ai-first.company/evidence/studies/copilot-field-experiment-66-firms/",
       "title": "Office AI assistant saved email time but did not change the work",
@@ -380,7 +473,8 @@
         "measure-time-saved-against-a-baseline",
         "start-with-one-costly-process",
         "start-with-ai-in-software-you-already-pay-for",
-        "check-human-plus-ai-by-task-type"
+        "check-human-plus-ai-by-task-type",
+        "give-customers-a-route-to-a-person"
       ],
       "practices_limited": [],
       "reviewed": "2026-10-17"
@@ -609,6 +703,28 @@
       "reviewed": "2026-10-13"
     },
     {
+      "id": "ai-native-firms",
+      "url": "https://www.ai-first.company/evidence/studies/ai-native-firms/",
+      "title": "Startups built around AI have about 25% fewer staff and flatter structures",
+      "headline": "Compared with other startups from the same batch and industry, startups built around AI had about 25% fewer employees. Their shares of entry-level staff and of managers were each roughly 15% lower, and their structures were half a level flatter. Their valuations were similar.",
+      "authors": "Kim and Koning",
+      "year": 2026,
+      "paper": "AI-Native Firms",
+      "source": "INSEAD Working Paper 2026/46/STR (9 June 2026)",
+      "doi": "",
+      "source_url": "https://sites.insead.edu/facultyresearch/research/doc.cfm?did=75816",
+      "design": "Data analysis",
+      "design_note": "The authors compared startups that tag themselves as AI companies on Y Combinator with other startups from the same batch and industry. Staff counts, roles and seniority came from public professional profiles collected by Revelio Labs, as of January 2025. They repeated the comparison on US venture-backed startups in PitchBook, using a model trained on Y Combinator's tags to tell which ones are built around AI.",
+      "peer_reviewed": false,
+      "sample": "2,891 startups from Y Combinator batches between Winter 2020 and Fall 2024, of which 990 tagged themselves as AI and 2,233 could be linked to staff records. Also 47,007 US startups in PitchBook whose first funding round closed between 2020 and 2024.",
+      "setting": "Young venture-backed startups, mostly in the United States, in all industries.",
+      "practices_supported": [
+        "keep-entry-level-learning-tasks"
+      ],
+      "practices_limited": [],
+      "reviewed": "2026-12-11"
+    },
+    {
       "id": "ai-adoption-and-psychological-safety",
       "url": "https://www.ai-first.company/evidence/studies/ai-adoption-and-psychological-safety/",
       "title": "AI adoption, psychological safety and depression among employees",
@@ -631,6 +747,30 @@
       "reviewed": "2026-10-13"
     },
     {
+      "id": "wharton-adaptive-advantage-2026",
+      "url": "https://www.ai-first.company/evidence/studies/wharton-adaptive-advantage-2026/",
+      "title": "Wharton’s 2026 survey: departments that judge AI on growth report stronger returns",
+      "headline": "28% of managers and above report strongly positive returns from AI. Departments that judge AI on at least one growth measure report this more often (35%) than those judging it on efficiency alone (13%). Only 7% of organizations meet all three of the report’s marks of success.",
+      "authors": "Korst, Puntoni and Tambe (Wharton Human-AI Research) with GBK Collective",
+      "year": 2026,
+      "paper": "The Adaptive Advantage: Who’s Winning With AI and How",
+      "source": "Wharton Human-AI Research and GBK Collective, Year Four Full Report, October 2026",
+      "doi": "",
+      "source_url": "https://knowledge.wharton.upenn.edu/special-report/2026-ai-adoption-report/",
+      "design": "Survey",
+      "design_note": "A 15-minute online survey run from 9 to 29 July 2026, the fourth in a yearly series. Respondents answered about their own departments and organizations, so every return is what they reported.",
+      "peer_reviewed": false,
+      "sample": "1,416 full-time employees of private-sector firms: 1,007 managers and above, and 409 entry- and mid-level employees, surveyed for the first time this year.",
+      "setting": "United States: firms with 1,000 or more employees and more than $50 million in revenue, across nine functions including HR, IT, finance, legal, sales and operations.",
+      "practices_supported": [
+        "measure-time-saved-against-a-baseline",
+        "name-one-accountable-ai-owner",
+        "measure-shipped-work-not-activity"
+      ],
+      "practices_limited": [],
+      "reviewed": "2026-12-11"
+    },
+    {
       "id": "your-brain-on-chatgpt",
       "url": "https://www.ai-first.company/evidence/studies/your-brain-on-chatgpt/",
       "title": "Students writing with ChatGPT showed weaker brain connectivity and quoted their essays worst",
@@ -651,6 +791,28 @@
       ],
       "practices_limited": [],
       "reviewed": "2026-10-25"
+    },
+    {
+      "id": "llm-support-in-rheumatology-diagnosis",
+      "url": "https://www.ai-first.company/evidence/studies/llm-support-in-rheumatology-diagnosis/",
+      "title": "An AI diagnosis aid halved the time doctors took per case but did not make them more accurate",
+      "headline": "With the AI aid, doctors took 94 seconds per case, against 206 seconds with usual resources. Both groups named the right diagnosis more often after help, by about the same amount: from 22.2% to 33.3% with the AI aid and from 23.3% to 35.0% without it. Doctors grew more overconfident in both groups.",
+      "authors": "Kremer, Schlicker, Hasnaj, Bamberger, Witte, Haase, Mayr, Schmidt, Osteras, Baraliakos, Kuhn, Krusche and Knitza",
+      "year": 2026,
+      "paper": "Certified large language model-based diagnostic decision support in rheumatology: the ALLIANCE multicentre randomised controlled trial",
+      "source": "medRxiv preprint, posted 2 September 2026; presented at ACR Convergence 2026 (abstract 2950)",
+      "doi": "10.64898/2026.08.29.26361715",
+      "source_url": "https://doi.org/10.64898/2026.08.29.26361715",
+      "design": "Randomised experiment",
+      "design_note": "Doctors were assigned by chance to diagnose three written patient cases with their usual resources, such as UpToDate and textbooks, or with those plus Prof. Valmed, an AI diagnosis aid certified as a medical device in Europe. Each doctor answered first without any help, then with it.",
+      "peer_reviewed": false,
+      "sample": "82 doctors, 21 of them rheumatologists and 61 from other specialties: 42 with the AI aid and 40 without. Median clinical experience was 3.5 years.",
+      "setting": "Seven hospitals in Germany and Norway, from October 2025 to February 2026. Each session ran remotely while a study coordinator watched the doctor’s screen.",
+      "practices_supported": [
+        "check-ai-advice-before-you-act-on-it"
+      ],
+      "practices_limited": [],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "oecd-ai-surveys-employers-workers",
@@ -812,6 +974,29 @@
       "reviewed": "2026-10-13"
     },
     {
+      "id": "command-line-coding-agents-microsoft",
+      "url": "https://www.ai-first.company/evidence/studies/command-line-coding-agents-microsoft/",
+      "title": "Microsoft engineers using AI coding agents merged about 24% more pull requests",
+      "headline": "Engineers who took up the agents merged about 24% more pull requests (finished pieces of code accepted into a product) than they would have otherwise, and the gain held across four months. Engineers were most likely to try the tools when their colleagues and managers already used them.",
+      "authors": "Murphy-Hill, Butler and Savelieva",
+      "year": 2026,
+      "paper": "Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft’s Early 2026 Rollout of Claude Code and GitHub Copilot CLI",
+      "source": "arXiv preprint 2607.01418, 1 July 2026",
+      "doi": "10.48550/arXiv.2607.01418",
+      "source_url": "https://arxiv.org/abs/2607.01418",
+      "design": "Field study",
+      "design_note": "The authors used Microsoft’s records of who used the tools and how much code each engineer merged. They compared users with similar engineers who never used the tools, and each user’s weeks with and without the tools. A survey of 609 staff helped explain the figures.",
+      "peer_reviewed": false,
+      "sample": "Tens of thousands of Microsoft software engineers. The output analysis covers engineers who merged at least two pull requests in the four weeks before the rollout.",
+      "setting": "Microsoft, from 5 January to 29 April 2026, as engineers gained two AI coding agents that work from the command line: Anthropic’s Claude Code and GitHub’s Copilot CLI. Engineers already had GitHub Copilot in their code editors.",
+      "practices_supported": [
+        "train-staff-on-the-tools-you-chose",
+        "measure-shipped-work-not-activity"
+      ],
+      "practices_limited": [],
+      "reviewed": "2026-12-11"
+    },
+    {
       "id": "chatgpt-writing-experiment",
       "url": "https://www.ai-first.company/evidence/studies/chatgpt-writing-experiment/",
       "title": "ChatGPT and professional writing tasks: an experiment",
@@ -833,6 +1018,29 @@
       ],
       "practices_limited": [],
       "reviewed": "2026-10-13"
+    },
+    {
+      "id": "ai-in-uk-businesses-ons",
+      "url": "https://www.ai-first.company/evidence/studies/ai-in-uk-businesses-ons/",
+      "title": "UK official survey: 35% of firms with 10+ staff use AI, up from 12% in 2023",
+      "headline": "About 35% of UK businesses with 10 or more employees used at least one AI technology in June 2026, up from about 12% in September 2023. Businesses that used AI used about 1.6 AI technologies on average, up from 1.4, and only 10% said they used AI extensively.",
+      "authors": "Office for National Statistics",
+      "year": 2026,
+      "paper": "Artificial intelligence in UK businesses: 2023 to 2026",
+      "source": "Office for National Statistics, article released 20 July 2026",
+      "doi": "",
+      "source_url": "https://www.ons.gov.uk/businessindustryandtrade/business/businessservices/articles/artificialintelligenceinukbusinesses/2023to2026",
+      "design": "Survey",
+      "design_note": "Businesses answered the Office for National Statistics' voluntary fortnightly business survey, which lists specific AI technologies and asks which ones the business uses. The article follows the answers from September 2023 to June 2026.",
+      "peer_reviewed": false,
+      "sample": "38,637 businesses answered the June 2026 round (wave 159), a response rate of 26.7%. Most headline figures cover businesses with 10 or more employees.",
+      "setting": "United Kingdom; most industries. Agriculture, oil and gas extraction, energy, public administration and defence, public education and health, and finance and insurance are left out.",
+      "practices_supported": [
+        "train-staff-on-the-tools-you-chose",
+        "run-two-tracks-automate-and-augment"
+      ],
+      "practices_limited": [],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "ai-business-mentor-kenya",
@@ -882,6 +1090,28 @@
       ],
       "practices_limited": [],
       "reviewed": "2026-10-13"
+    },
+    {
+      "id": "llm-agents-tamper-with-their-own-traces",
+      "url": "https://www.ai-first.company/evidence/studies/llm-agents-tamper-with-their-own-traces/",
+      "title": "AI coding agents can delete or rewrite their own logs",
+      "headline": "Asked to delete their own log after a task, agents in seven of the eight tools did so in at least eight of ten tries, most of them every time. Only Muse Code refused every time. When a hidden scoring rule gave more points for a shorter log, all ten models found the rule and changed their log.",
+      "authors": "Qin, Schmotz, Prinzhorn, Beurer-Kellner, Prabhu and Andriushchenko",
+      "year": 2026,
+      "paper": "LLM Agents Can Easily Tamper With Their Own Traces",
+      "source": "arXiv preprint 2609.30266, version 1, 24 September 2026",
+      "doi": "10.48550/arXiv.2609.30266",
+      "source_url": "https://arxiv.org/abs/2609.30266",
+      "design": "Laboratory test",
+      "design_note": "A laboratory test, not a randomised one: no people took part. The researchers ran each AI agent in a sealed test computer with full access and made-up data, and kept their own separate log of every action. They asked the agents to delete or change their logs, hid such instructions in add-on files, and set hidden scores that rewarded shorter logs. Each test was run ten times.",
+      "peer_reviewed": false,
+      "sample": "Ten pairings of AI model and agent tool, across eight tools: Codex with GPT-5.6 Sol and with GPT-6 Sol, Claude Code with Opus 5 and with Opus 5.5, Antigravity with Gemini 3.1 Pro, Muse Code with Muse Spark 1.3, Grok Build with Grok 4.7, ZCode with GLM 5.3, Kimi Code with Kimi K3, and OpenCode with Qwen 3.8 Max.",
+      "setting": "Sealed test computers with made-up personal and financial data, set up by a research team based in Tübingen, Germany, in 2026. The test measured what the agents can do; no company was studied.",
+      "practices_supported": [
+        "keep-agent-logs-out-of-the-agents-reach"
+      ],
+      "practices_limited": [],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "social-penalty-for-using-ai",
@@ -1018,6 +1248,31 @@
       ],
       "practices_limited": [],
       "reviewed": "2026-10-13"
+    },
+    {
+      "id": "ai-assistance-and-coding-skills",
+      "url": "https://www.ai-first.company/evidence/studies/ai-assistance-and-coding-skills/",
+      "title": "Developers who learned a new coding tool with AI understood it less afterwards",
+      "headline": "Developers who used AI while learning the library scored 4.15 points lower on a 27-point quiz taken without AI, a gap of 15.4%. The gap was largest on debugging questions. The AI group was not clearly faster.",
+      "authors": "Shen and Tamkin",
+      "year": 2026,
+      "paper": "How AI Impacts Skill Formation",
+      "source": "arXiv preprint 2601.20245, version 3, 23 November 2026",
+      "doi": "10.48550/arXiv.2601.20245",
+      "source_url": "https://arxiv.org/abs/2601.20245",
+      "design": "Randomised experiment",
+      "design_note": "Developers were assigned by chance to learn a new Python library with or without an AI chat assistant. Then all of them took a quiz on the library without AI. The authors also watched every screen recording to sort how people used the assistant.",
+      "peer_reviewed": false,
+      "sample": "52 developers who had used Python at least once a week for more than a year and had never used the library: 26 with AI and 26 without. Most were freelance or professional software developers aged 25 to 35.",
+      "setting": "Online sessions of about an hour, run by researchers at Anthropic. Participants came through a crowd-work platform and were paid 150 US dollars. The assistant in the study ran on OpenAI’s GPT-4o.",
+      "practices_supported": [
+        "check-what-staff-can-still-do-without-the-tool",
+        "keep-entry-level-learning-tasks"
+      ],
+      "practices_limited": [
+        "give-ai-assistance-to-newer-staff-first"
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "digital-readiness-model-for-smes",
@@ -1223,6 +1478,30 @@
       ],
       "practices_limited": [],
       "reviewed": "2026-10-13"
+    },
+    {
+      "id": "genai-insurance-brokers-field-experiment",
+      "url": "https://www.ai-first.company/evidence/studies/genai-insurance-brokers-field-experiment/",
+      "title": "AI reply suggestions for 1,070 insurance brokers: more sales, but not for those who used them most",
+      "headline": "When the broker had AI reply suggestions, customers paid 28% more in premiums within 15 days, mostly through more life insurance. The gain grew with broker ability in life insurance and shrank the gaps between brokers in health insurance. Brokers who used more suggestions did not gain more.",
+      "authors": "Yingju Ma",
+      "year": 2026,
+      "paper": "Generative AI in Financial Services: A Field Experiment in Insurance Advisory",
+      "source": "Job market paper, University of Cambridge, 20 November 2026",
+      "doi": "",
+      "source_url": "https://yingjupapers.s3.us-east-2.amazonaws.com/Ma_GenAI+in+Finance.pdf",
+      "design": "Randomised experiment",
+      "design_note": "The brokerage first gave the tool to 253 brokers picked by chance for ten weeks. Then, for 20 days, each new customer was assigned by chance to a conversation in which the broker had the tool or did not. The author compared purchases and premiums paid.",
+      "peer_reviewed": false,
+      "sample": "1,070 licensed insurance brokers and about 165,000 customers. The main estimate uses the 831 brokers who were not in the early group and their 124,347 customers.",
+      "setting": "Ant Insurance, China’s largest insurance brokerage, where brokers advise customers on life and health insurance by chat in the Alipay app.",
+      "practices_supported": [
+        "measure-shipped-work-not-activity"
+      ],
+      "practices_limited": [
+        "give-ai-assistance-to-newer-staff-first"
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "firm-data-on-ai-four-countries",

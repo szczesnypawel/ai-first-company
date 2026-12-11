@@ -2,10 +2,10 @@
   "name": "Company cases of AI use, with outcomes and sources",
   "description": "Named companies that used AI at work, one row per case. Each row gives the company, what it does, the country, the period, the size band, the kind of work AI was used for, how the case turned out, who produced the figures, the practices the case bears on, and the public sources.",
   "url": "https://www.ai-first.company/evidence/cases/",
-  "version": "2026-10-28",
+  "version": "2026-12-11",
   "licence": "Data: CC BY 4.0, Paweł Szczęsny, ai-first.company",
   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 43,
+  "count": 50,
   "rows": [
     {
       "id": "accessibe-ai-accessibility-claims",
@@ -155,6 +155,62 @@
         }
       ],
       "reviewed": "2026-10-13"
+    },
+    {
+      "id": "anthropic-ai-only-billing-support",
+      "url": "https://www.ai-first.company/evidence/cases/anthropic-ai-only-billing-support/",
+      "title": "Anthropic: billing support handled by an AI agent, and customers who could not reach a person",
+      "summary": "Anthropic, which makes the Claude AI models, sends support requests to an AI agent first. It says the agent resolves about 560,000 requests a month. Six customers with billing errors told a San Francisco newspaper about their cases, and only two of them ever reached a person. Anthropic did not respond to the newspaper. A California law from 2027 requires large firms to offer a route to a person.",
+      "company": "Anthropic",
+      "business": "AI company (maker of the Claude models)",
+      "country": "United States (customers in the US, Canada and Taiwan)",
+      "period": "Reported October 2026",
+      "size": "",
+      "industries": [],
+      "tasks": [
+        "Customer service and support"
+      ],
+      "outcome": "Company-reported result",
+      "figures_from": "The company itself",
+      "practices": [
+        {
+          "id": "set-the-limits-before-the-tool-acts",
+          "title": "Set the limits before the tool acts",
+          "url": "https://www.ai-first.company/practices/set-the-limits-before-the-tool-acts/",
+          "relation": "applied"
+        },
+        {
+          "id": "correct-ai-mistakes-fast-and-in-the-open",
+          "title": "When AI output goes wrong, correct it fast and in the open",
+          "url": "https://www.ai-first.company/practices/correct-ai-mistakes-fast-and-in-the-open/",
+          "relation": "missing"
+        },
+        {
+          "id": "give-customers-a-route-to-a-person",
+          "title": "Give customers a quick route to a person when AI answers them",
+          "url": "https://www.ai-first.company/practices/give-customers-a-route-to-a-person/",
+          "relation": "missing"
+        }
+      ],
+      "sources": [
+        {
+          "label": "The San Francisco Standard (15 October 2026). Anthropic uses AI to dodge customer complaints. A new law may force a change. Interviews with six customers; Anthropic did not respond.",
+          "url": "https://sfstandard.com/2026/10/15/anthropic-customer-service-human/"
+        },
+        {
+          "label": "Fin. Fin AI Agent pricing (the vendor’s list price, with a testimonial from Anthropic’s head of AI support). Accessed 11 December 2026.",
+          "url": "https://fin.ai/pricing"
+        },
+        {
+          "label": "Anthropic. How to get support. Claude Help Center. Accessed 11 December 2026.",
+          "url": "https://support.claude.com/en/articles/9015913-how-to-get-support"
+        },
+        {
+          "label": "California Assembly Bill 1609 (Zbur), Customer service chatbots. Chapter 733, Statutes of 2026, approved 28 September 2026.",
+          "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1609"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "ashurst-generative-ai-trials",
@@ -330,11 +386,11 @@
       "id": "commonwealth-bank-voice-bot-job-cuts",
       "url": "https://www.ai-first.company/evidence/cases/commonwealth-bank-voice-bot-job-cuts/",
       "title": "Commonwealth Bank of Australia cut 45 roles for a voice bot, then said they were not redundant",
-      "summary": "Commonwealth Bank of Australia announced that an AI voice bot would replace 45 customer-service roles. The staff union said calls were rising, not falling. A month later the bank said its assessment had been an error, that the roles were not redundant, and apologised.",
+      "summary": "Commonwealth Bank of Australia announced that an AI voice bot would replace 45 customer-service roles. The staff union said calls were rising, not falling. A month later the bank said its assessment had been an error, that the roles were not redundant, and apologised. In 2026 the bank cut hundreds more roles, and set up a three-year programme of about A$90 million to retrain and move staff.",
       "company": "Commonwealth Bank of Australia",
       "business": "Bank",
       "country": "Australia",
-      "period": "July – August 2025",
+      "period": "July 2025 – November 2026",
       "size": "Enterprise (1,000+ employees)",
       "industries": [],
       "tasks": [
@@ -370,9 +426,21 @@
         {
           "label": "Information Age, Australian Computer Society (21 August 2025). CBA reverses AI-driven job cuts, admits ‘error’. Quotes the bank’s spokesperson and the Finance Sector Union.",
           "url": "https://ia.acs.org.au/article/2025/cba-reverses-ai-driven-job-cuts--admits--error-.html"
+        },
+        {
+          "label": "Finance Sector Union (24 February 2026). CBA cuts 300 jobs following $5 billion profit; union says Future Workforce Program must support displaced workers.",
+          "url": "https://www.fsunion.org.au/cba-cuts-300-jobs-following-5-billion-profit-union-says-future-workforce-program-must-support-displaced-workers/"
+        },
+        {
+          "label": "Information Age, Australian Computer Society (10 July 2026). Commonwealth Bank cuts more tech jobs. Quotes the bank and the Finance Sector Union.",
+          "url": "https://ia.acs.org.au/article/2026/commonwealth-bank-cuts-more-tech-jobs.html"
+        },
+        {
+          "label": "Commonwealth Bank of Australia (18 November 2026). Future workforce principles. Bank newsroom.",
+          "url": "https://www.commbank.com.au/articles/newsroom/2026/11/workforce-principles.html"
         }
       ],
-      "reviewed": "2026-10-17"
+      "reviewed": "2026-12-11"
     },
     {
       "id": "deloitte-australia-report-corrections",
@@ -579,11 +647,11 @@
       "id": "duolingo-ai-course-content",
       "url": "https://www.ai-first.company/evidence/cases/duolingo-ai-course-content/",
       "title": "Duolingo: 148 new language courses in about a year, after 12 years for the first 100",
-      "summary": "Duolingo replaced a slow, manual way of writing language courses with one built around AI. It launched 148 new courses in under a year, after taking about 12 years over its first 100. The same week, its chief executive told all staff what “AI-first” would mean for contractors, hiring and headcount.",
+      "summary": "Duolingo replaced a slow, manual way of writing language courses with one built around AI. It launched 148 new courses in under a year, after taking about 12 years over its first 100. The same week, its chief executive told all staff what “AI-first” would mean for contractors, hiring and headcount. The email drew criticism, but daily active users kept growing: 64.9 million in the third quarter of 2026, 29% more than a year earlier.",
       "company": "Duolingo",
       "business": "Language-learning app",
       "country": "United States",
-      "period": "2024 – April 2025",
+      "period": "2024 – November 2026",
       "size": "Mid-market (250–999 employees)",
       "industries": [],
       "tasks": [
@@ -627,9 +695,21 @@
         {
           "label": "Duolingo (28 February 2025). Annual report for 2024 (Form 10-K), filed with the US Securities and Exchange Commission. Source of the employee count.",
           "url": "https://www.sec.gov/Archives/edgar/data/1562088/000156208825000042/duol-20241231.htm"
+        },
+        {
+          "label": "Fortune (18 August 2025). Duolingo CEO admits controversial AI memo did not give enough context. Reports his interview with The New York Times.",
+          "url": "https://fortune.com/2025/08/18/duolingo-ceo-admits-controversial-ai-memo-did-not-give-enough-context-insists-company-never-laid-off-full-time-employees/"
+        },
+        {
+          "label": "Duolingo (26 February 2026). Fourth quarter and full year 2025 shareholder letter, filed with the US Securities and Exchange Commission.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026012246/q4fy25duolingo12-31x25shar.htm"
+        },
+        {
+          "label": "Duolingo (3 November 2026). Third quarter 2026 shareholder letter, filed with the US Securities and Exchange Commission.",
+          "url": "https://www.sec.gov/Archives/edgar/data/1562088/000162828026069474/q3fy26duolingo9-30x26share.htm"
         }
       ],
-      "reviewed": "2026-10-13"
+      "reviewed": "2026-12-11"
     },
     {
       "id": "ebay-machine-translation",
@@ -784,6 +864,54 @@
       "reviewed": "2026-10-25"
     },
     {
+      "id": "ford-rehires-engineers-after-ai-quality-systems",
+      "url": "https://www.ai-first.company/evidence/cases/ford-rehires-engineers-after-ai-quality-systems/",
+      "title": "Ford: automated quality checks fell short, so it brought back veteran engineers",
+      "summary": "Ford relied more and more on automated quality systems, and its quality problems continued. Over three years it hired about 350 veteran engineers to review designs and retrain its AI tools. Its executives credit them with lower warranty and recall costs, and Ford kept its AI tools.",
+      "company": "Ford Motor Company",
+      "business": "Carmaker",
+      "country": "United States",
+      "period": "2023 – June 2026",
+      "size": "Enterprise (1,000+ employees)",
+      "industries": [
+        "Manufacturing"
+      ],
+      "tasks": [
+        "Production, quality and logistics"
+      ],
+      "outcome": "Partly walked back",
+      "figures_from": "The company itself",
+      "practices": [
+        {
+          "id": "keep-a-person-checking-what-goes-out",
+          "title": "Keep a person checking anything that goes to a customer or carries legal weight",
+          "url": "https://www.ai-first.company/practices/keep-a-person-checking-what-goes-out/",
+          "relation": "later"
+        },
+        {
+          "id": "run-two-tracks-automate-and-augment",
+          "title": "Run two tracks: hand some tasks to AI, give experts AI help on others",
+          "url": "https://www.ai-first.company/practices/run-two-tracks-automate-and-augment/",
+          "relation": "later"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ford Motor Company (25 June 2026). Ford Named Top Mainstream Brand for New Vehicle Quality in JD Power 2026 U.S. Initial Quality Study, First Time Since 2010. Press release.",
+          "url": "https://s205.q4cdn.com/882619693/files/doc_news/2026/Jun/25/Ford-Named-Top-Mainstream-Brand-for-New-Vehicle-Quality-in-JD-Power-2026-U-S-Initial-Quality-Study.pdf"
+        },
+        {
+          "label": "Keith Naughton, Bloomberg, republished by Insurance Journal (1 July 2026). Ford’s AI Hiccups Lead Carmaker to Rehire ‘Gray Beard’ Engineers. Quotes Ford’s executives from a call with reporters and from Bloomberg TV.",
+          "url": "https://www.insurancejournal.com/news/national/2026/07/01/875883.htm"
+        },
+        {
+          "label": "TechCrunch (28 June 2026). Ford rehires ‘gray beard’ engineers after AI falls short.",
+          "url": "https://techcrunch.com/2026/06/28/ford-rehires-gray-beard-engineers-after-ai-falls-short/"
+        }
+      ],
+      "reviewed": "2026-12-11"
+    },
+    {
       "id": "garfield-law-ai-law-firm",
       "url": "https://www.ai-first.company/evidence/cases/garfield-law-ai-law-firm/",
       "title": "Garfield.Law: a regulator authorised an AI-run law firm for small debt claims, with limits",
@@ -826,6 +954,48 @@
         }
       ],
       "reviewed": "2026-10-17"
+    },
+    {
+      "id": "genesisai-sec-false-ai-claims",
+      "url": "https://www.ai-first.company/evidence/cases/genesisai-sec-false-ai-claims/",
+      "title": "GenesisAI: an AI start-up raised $5.3 million from small investors on forecasts and partnerships it could not support",
+      "summary": "GenesisAI, a US start-up building a marketplace for AI services, raised more than $5.3 million from more than 4,000 mostly small investors. It forecast revenue of up to $250 million by 2024 and earned about $40,000 that year. The US securities regulator says its valuations, “partnerships” and waitlist were misleading. The company and its founder settled without admitting the allegations.",
+      "company": "GenesisAI",
+      "business": "Start-up building an online marketplace for AI services",
+      "country": "United States (based in Miami, Florida, at the time)",
+      "period": "Fundraising December 2019 – December 2024, settled August 2026",
+      "size": "",
+      "industries": [],
+      "tasks": [
+        "Product development"
+      ],
+      "outcome": "Went wrong",
+      "figures_from": "Official record",
+      "practices": [
+        {
+          "id": "claim-only-what-your-ai-has-been-tested-to-do",
+          "title": "Claim only what your AI has been tested to do",
+          "url": "https://www.ai-first.company/practices/claim-only-what-your-ai-has-been-tested-to-do/",
+          "relation": "missing"
+        },
+        {
+          "id": "know-the-rules-that-apply-to-your-ai-use",
+          "title": "Know the rules that already apply to your AI use",
+          "url": "https://www.ai-first.company/practices/know-the-rules-that-apply-to-your-ai-use/",
+          "relation": "missing"
+        }
+      ],
+      "sources": [
+        {
+          "label": "US Securities and Exchange Commission (26 August 2026). GenesisAI Corp. and Archil Cheishvili. Litigation Release No. 26619.",
+          "url": "https://www.sec.gov/enforcement-litigation/litigation-releases/lr-26619"
+        },
+        {
+          "label": "US Securities and Exchange Commission (26 August 2026). Complaint, SEC v. GenesisAI Corp. and Archil Cheishvili, US District Court for the Southern District of Florida, No. 1:26-cv-25837.",
+          "url": "https://www.sec.gov/files/litigation/complaints/2026/comp26619.pdf"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "gilberts-chartered-accountants-ai-first-steps",
@@ -1058,6 +1228,51 @@
       "reviewed": "2026-10-17"
     },
     {
+      "id": "jobandtalent-ai-agents-operating-costs",
+      "url": "https://www.ai-first.company/evidence/cases/jobandtalent-ai-agents-operating-costs/",
+      "title": "Job&Talent: a staffing company says AI agents cut its overhead costs by more than 30%",
+      "summary": "Job&Talent finds temporary workers for frontline jobs such as logistics. In October 2026 it said that AI agents had cut its sales, general and administrative costs by more than 30%, and that its AI recruiter, Clara, had run 5 million voice interviews at 80% lower cost per interview. The company gave no starting year for the cut, and nobody outside it has checked the figures.",
+      "company": "Job&Talent",
+      "business": "Staffing company that places temporary frontline workers",
+      "country": "Spain (headquarters in Madrid), working in Europe, the US and Latin America",
+      "period": "Late 2024 – October 2026",
+      "size": "",
+      "industries": [],
+      "tasks": [
+        "Hiring and HR",
+        "Software and IT"
+      ],
+      "outcome": "Company-reported result",
+      "figures_from": "The company itself",
+      "practices": [
+        {
+          "id": "measure-time-saved-against-a-baseline",
+          "title": "Measure time saved per task against a baseline",
+          "url": "https://www.ai-first.company/practices/measure-time-saved-against-a-baseline/",
+          "relation": "applied"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Staffing Industry Analysts (9 October 2026). Job&Talent says AI agents cut operating costs by over 30%. Reports the company’s announcement and its statements to the publisher.",
+          "url": "https://www.staffingindustry.com/news/global-daily-news/jobtalent-says-ai-agents-cut-operating-costs-by-30"
+        },
+        {
+          "label": "Job&Talent (24 September 2025). Job&Talent outperforms the market, boosts profitability, and evolves into an AI-powered workforce platform. Press release.",
+          "url": "https://www.jobandtalent.com/news/strong-profitability-gains-and-ai-evolution"
+        },
+        {
+          "label": "Job&Talent (20 August 2025). Job&Talent scales its AI squad. Press release.",
+          "url": "https://www.jobandtalent.com/news/scaling-ai-agent-squad"
+        },
+        {
+          "label": "Staffing Industry Analysts (7 September 2026). Spain’s Eurofirms acquires outsourcing specialist Avanza. Quotes a Job&Talent spokesperson on the sale.",
+          "url": "https://www.staffingindustry.com/news/global-daily-news/spains-eurofirms-acquires-outsourcing-specialist-avanza"
+        }
+      ],
+      "reviewed": "2026-12-11"
+    },
+    {
       "id": "klarna-ai-marketing",
       "url": "https://www.ai-first.company/evidence/cases/klarna-ai-marketing/",
       "title": "Klarna: AI cut spending on outside marketing suppliers by a quarter",
@@ -1126,6 +1341,12 @@
           "id": "check-human-plus-ai-by-task-type",
           "title": "For each kind of task, test whether a person with AI beats either one alone",
           "url": "https://www.ai-first.company/practices/check-human-plus-ai-by-task-type/",
+          "relation": "later"
+        },
+        {
+          "id": "give-customers-a-route-to-a-person",
+          "title": "Give customers a quick route to a person when AI answers them",
+          "url": "https://www.ai-first.company/practices/give-customers-a-route-to-a-person/",
           "relation": "later"
         }
       ],
@@ -1210,6 +1431,56 @@
         }
       ],
       "reviewed": "2026-10-13"
+    },
+    {
+      "id": "lowes-mylow-companion-staff-assistant",
+      "url": "https://www.ai-first.company/evidence/cases/lowes-mylow-companion-staff-assistant/",
+      "title": "Lowe’s: an AI assistant for store staff started at 60% accuracy and went to every store",
+      "summary": "Lowe’s, a US home-improvement retailer, built Mylow Companion, an AI assistant that store staff ask about products, projects and stock. In a two-store test it was about 60% accurate, and staff ratings of its answers were used to improve it. Lowe’s rolled it out to all its stores in May 2025 and says customer satisfaction scores rise by 200 basis points when staff use it with customers.",
+      "company": "Lowe’s",
+      "business": "Home-improvement retailer",
+      "country": "United States",
+      "period": "May 2025 – September 2026",
+      "size": "Enterprise (1,000+ employees)",
+      "industries": [
+        "E-commerce and retail"
+      ],
+      "tasks": [
+        "Customer service and support"
+      ],
+      "outcome": "Company-reported result",
+      "figures_from": "The company itself",
+      "practices": [
+        {
+          "id": "start-with-one-costly-process",
+          "title": "Start with one costly process, not a company-wide rollout",
+          "url": "https://www.ai-first.company/practices/start-with-one-costly-process/",
+          "relation": "applied"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Lowe’s (5 May 2025). Lowe’s deploys first at-scale AI assistant for retail associates. Press release, as published by Finviz.",
+          "url": "https://finviz.com/news/46319/lowes-deploys-first-at-scale-ai-assistant-for-retail-associates"
+        },
+        {
+          "label": "Lowe’s Companies (19 November 2025). Third-quarter 2025 earnings call. Edited transcript.",
+          "url": "https://corporate.lowes.com/sites/lowes-corp/files/low-usq-transcript-2025-11-19.pdf"
+        },
+        {
+          "label": "Lowe’s Companies (19 August 2026). Second-quarter 2026 earnings call. Edited transcript.",
+          "url": "https://corporate.lowes.com/sites/lowes-corp/files/low-usq-transcript-2026-08-19.pdf"
+        },
+        {
+          "label": "The AI Innovator (8 January 2026). Lowe’s SVP of AI: the inside story of the retailer’s AI transformation. Interview with Chandhu Nair.",
+          "url": "https://theaiinnovator.com/lowes-svp-of-ai-the-inside-story-of-the-retailers-ai-transformation/"
+        },
+        {
+          "label": "OpenAI (25 September 2026). Lowe’s. Customer story by the company that supplies the AI.",
+          "url": "https://openai.com/index/lowes"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "meta-regalbau-warehouse-analysis",
@@ -1647,6 +1918,62 @@
         }
       ],
       "reviewed": "2026-10-17"
+    },
+    {
+      "id": "delaware-chancery-ai-citations-despite-policy",
+      "url": "https://www.ai-first.company/evidence/cases/delaware-chancery-ai-citations-despite-policy/",
+      "title": "Richards, Layton & Finger: an AI policy and training worked for the firm, but not for the brief",
+      "summary": "A partner used an AI tool the firm had not approved for general use to revise a court brief. It added made-up quotations and wrong descriptions of cases, and he filed it without checking. The Delaware Court of Chancery fined him $2,500. It did not sanction the firm, because the firm had a written AI policy and trained more than 200 staff.",
+      "company": "Richards, Layton & Finger",
+      "business": "Law firm",
+      "country": "United States (Delaware Court of Chancery)",
+      "period": "January – November 2026",
+      "size": "",
+      "industries": [
+        "Professional services"
+      ],
+      "tasks": [
+        "Legal research, drafting and filings"
+      ],
+      "outcome": "Went wrong",
+      "figures_from": "Court or tribunal record",
+      "practices": [
+        {
+          "id": "write-a-short-ai-use-policy",
+          "title": "Write a one-page AI-use policy staff will actually read",
+          "url": "https://www.ai-first.company/practices/write-a-short-ai-use-policy/",
+          "relation": "applied"
+        },
+        {
+          "id": "train-staff-on-the-tools-you-chose",
+          "title": "Train staff on the tools you actually chose",
+          "url": "https://www.ai-first.company/practices/train-staff-on-the-tools-you-chose/",
+          "relation": "applied"
+        },
+        {
+          "id": "keep-a-person-checking-what-goes-out",
+          "title": "Keep a person checking anything that goes to a customer or carries legal weight",
+          "url": "https://www.ai-first.company/practices/keep-a-person-checking-what-goes-out/",
+          "relation": "missing"
+        },
+        {
+          "id": "correct-ai-mistakes-fast-and-in-the-open",
+          "title": "When AI output goes wrong, correct it fast and in the open",
+          "url": "https://www.ai-first.company/practices/correct-ai-mistakes-fast-and-in-the-open/",
+          "relation": "missing"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Leiske v. Kidd, C.A. No. 2025-0426-CDW (LWW). Letter opinion on the Order to Show Cause, 13 November 2026. Delaware Court of Chancery (Vice Chancellor Lori W. Will).",
+          "url": "https://courts.delaware.gov/opinions/download.aspx?id=403420"
+        },
+        {
+          "label": "Bloomberg Law (13 November 2026). Delaware Chancery Court sanctions attorney for AI hallucinations.",
+          "url": "https://news.bgov.com/ip-law/delaware-chancery-court-sanctions-attorney-for-ai-hallucinations"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "rite-aid-facial-recognition",
@@ -2129,6 +2456,56 @@
         }
       ],
       "reviewed": "2026-10-13"
+    },
+    {
+      "id": "who-gives-a-crap-ai-email-agent-wrong-price",
+      "url": "https://www.ai-first.company/evidence/cases/who-gives-a-crap-ai-email-agent-wrong-price/",
+      "title": "Who Gives A Crap: an AI email agent confirmed a wrong price to a customer",
+      "summary": "A price-rise email from Who Gives A Crap had a typo that halved one customer’s order. The customer asked if it was right, and the company’s AI email agent confirmed the wrong figures. The company shut the agent down, sent a correction and said it was working on testing.",
+      "company": "Who Gives A Crap",
+      "business": "Online seller of toilet paper delivered by subscription",
+      "country": "Australia",
+      "period": "July 2026",
+      "size": "",
+      "industries": [
+        "E-commerce and retail"
+      ],
+      "tasks": [
+        "Customer service and support"
+      ],
+      "outcome": "Went wrong",
+      "figures_from": "The company itself",
+      "practices": [
+        {
+          "id": "set-the-limits-before-the-tool-acts",
+          "title": "Set the limits before the tool acts",
+          "url": "https://www.ai-first.company/practices/set-the-limits-before-the-tool-acts/",
+          "relation": "missing"
+        },
+        {
+          "id": "keep-a-person-checking-what-goes-out",
+          "title": "Keep a person checking anything that goes to a customer or carries legal weight",
+          "url": "https://www.ai-first.company/practices/keep-a-person-checking-what-goes-out/",
+          "relation": "missing"
+        },
+        {
+          "id": "correct-ai-mistakes-fast-and-in-the-open",
+          "title": "When AI output goes wrong, correct it fast and in the open",
+          "url": "https://www.ai-first.company/practices/correct-ai-mistakes-fast-and-in-the-open/",
+          "relation": "applied"
+        }
+      ],
+      "sources": [
+        {
+          "label": "David Adams, SmartCompany (8 July 2026). Who Gives A Crap suspends AI agent after email error said prices would double. Quotes the company’s emails and a company spokesperson.",
+          "url": "https://www.smartcompany.com.au/retail/who-gives-a-crap-suspends-ai-agent-email-error-prices-would-double/"
+        },
+        {
+          "label": "CX Foundation (13 July 2026). Another AI Agent Taken Offline for Lying to a Customer, Follows Similar Incident at Facebook.",
+          "url": "https://cxfoundation.com/news/ai-agent-taken-offline-for-lying-to-a-customer"
+        }
+      ],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "workado-ai-detector-accuracy",

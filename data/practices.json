@@ -2,10 +2,10 @@
   "name": "Practices for running an AI-first business, rated by strength of evidence",
   "description": "Management practices for building and running a business with AI, one row per practice. Each row gives a summary, the theme, the stage, the company sizes and industries it fits, when to do it, the effort, the evidence level and flags, the studies for and against, and the company cases linked to it.",
   "url": "https://www.ai-first.company/practices/",
-  "version": "2026-11-11",
+  "version": "2026-12-11",
   "licence": "Data: CC BY 4.0, Paweł Szczęsny, ai-first.company",
   "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
-  "count": 31,
+  "count": 34,
   "rows": [
     {
       "id": "map-tasks-before-automating",
@@ -379,6 +379,12 @@
           "relation": "applied"
         },
         {
+          "id": "ford-rehires-engineers-after-ai-quality-systems",
+          "company": "Ford Motor Company",
+          "url": "https://www.ai-first.company/evidence/cases/ford-rehires-engineers-after-ai-quality-systems/",
+          "relation": "later"
+        },
+        {
           "id": "garfield-law-ai-law-firm",
           "company": "Garfield.Law",
           "url": "https://www.ai-first.company/evidence/cases/garfield-law-ai-law-firm/",
@@ -433,6 +439,12 @@
           "relation": "applied"
         },
         {
+          "id": "delaware-chancery-ai-citations-despite-policy",
+          "company": "Richards, Layton & Finger",
+          "url": "https://www.ai-first.company/evidence/cases/delaware-chancery-ai-citations-despite-policy/",
+          "relation": "missing"
+        },
+        {
           "id": "rite-aid-facial-recognition",
           "company": "Rite Aid",
           "url": "https://www.ai-first.company/evidence/cases/rite-aid-facial-recognition/",
@@ -455,6 +467,12 @@
           "company": "Siemens",
           "url": "https://www.ai-first.company/evidence/cases/siemens-ai-visual-inspection/",
           "relation": "applied"
+        },
+        {
+          "id": "who-gives-a-crap-ai-email-agent-wrong-price",
+          "company": "Who Gives A Crap",
+          "url": "https://www.ai-first.company/evidence/cases/who-gives-a-crap-ai-email-agent-wrong-price/",
+          "relation": "missing"
         },
         {
           "id": "zillow-offers-home-price-forecasts",
@@ -497,6 +515,18 @@
           "url": "https://www.ai-first.company/evidence/studies/ai-tutor-without-guardrails/",
           "citation": "Bastani, Bastani, Sungu, Ge, Kabakcı and Mariman (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), e2422633122.",
           "doi": "10.1073/pnas.2422633122"
+        },
+        {
+          "id": "command-line-coding-agents-microsoft",
+          "url": "https://www.ai-first.company/evidence/studies/command-line-coding-agents-microsoft/",
+          "citation": "Murphy-Hill, Butler and Savelieva (2026). Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft’s Early 2026 Rollout of Claude Code and GitHub Copilot CLI. arXiv preprint 2607.01418, 1 July 2026.",
+          "doi": "10.48550/arXiv.2607.01418"
+        },
+        {
+          "id": "ai-in-uk-businesses-ons",
+          "url": "https://www.ai-first.company/evidence/studies/ai-in-uk-businesses-ons/",
+          "citation": "Office for National Statistics (2026). Artificial intelligence in UK businesses: 2023 to 2026. Office for National Statistics, article released 20 July 2026.",
+          "doi": ""
         }
       ],
       "counter_studies": [],
@@ -536,6 +566,12 @@
           "company": "NSW Reconstruction Authority",
           "url": "https://www.ai-first.company/evidence/cases/nsw-reconstruction-authority-chatgpt-upload/",
           "relation": "later"
+        },
+        {
+          "id": "delaware-chancery-ai-citations-despite-policy",
+          "company": "Richards, Layton & Finger",
+          "url": "https://www.ai-first.company/evidence/cases/delaware-chancery-ai-citations-despite-policy/",
+          "relation": "applied"
         },
         {
           "id": "rite-aid-facial-recognition",
@@ -788,6 +824,12 @@
           "relation": "missing"
         },
         {
+          "id": "genesisai-sec-false-ai-claims",
+          "company": "GenesisAI",
+          "url": "https://www.ai-first.company/evidence/cases/genesisai-sec-false-ai-claims/",
+          "relation": "missing"
+        },
+        {
           "id": "rite-aid-facial-recognition",
           "company": "Rite Aid",
           "url": "https://www.ai-first.company/evidence/cases/rite-aid-facial-recognition/",
@@ -876,6 +918,24 @@
           "url": "https://www.ai-first.company/evidence/studies/firm-data-on-ai-four-countries/",
           "citation": "Yotzov, Barrero, Bloom, Bunn, Chawla, Davis, Foster, Jalca, Meyer, Mizen, Navarrete, Oh, Garcia Loredo, Reid, Smietanka, Thwaites and Wang (2026). Firm Data on AI. NBER Working Paper 34836 (February 2026, revised October 2026).",
           "doi": "10.3386/w34836"
+        },
+        {
+          "id": "cfo-survey-ai-productivity-paradox",
+          "url": "https://www.ai-first.company/evidence/studies/cfo-survey-ai-productivity-paradox/",
+          "citation": "Baslandze, Edwards, Graham, McClure, Sparks, Meyer, Waddell and Weitz (2026). Artificial Intelligence, Productivity, and the Workforce: Evidence From Corporate Executives. Journal of Finance: Insights and Perspectives, 1(1) (October 2026); earlier NBER Working Paper 34984.",
+          "doi": "10.1002/jfi2.70004"
+        },
+        {
+          "id": "wharton-adaptive-advantage-2026",
+          "url": "https://www.ai-first.company/evidence/studies/wharton-adaptive-advantage-2026/",
+          "citation": "Korst, Puntoni and Tambe (Wharton Human-AI Research) with GBK Collective (2026). The Adaptive Advantage: Who’s Winning With AI and How. Wharton Human-AI Research and GBK Collective, Year Four Full Report, October 2026.",
+          "doi": ""
+        },
+        {
+          "id": "writing-code-vs-shipping-code",
+          "url": "https://www.ai-first.company/evidence/studies/writing-code-vs-shipping-code/",
+          "citation": "Demirer, Musolff and Yang (2026). Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools. NBER Working Paper 35275 (May 2026, revised September 2026).",
+          "doi": "10.3386/w35275"
         }
       ],
       "counter_studies": [],
@@ -920,6 +980,12 @@
           "id": "hmrc-copilot-randomised-licences",
           "company": "HM Revenue & Customs (HMRC)",
           "url": "https://www.ai-first.company/evidence/cases/hmrc-copilot-randomised-licences/",
+          "relation": "applied"
+        },
+        {
+          "id": "jobandtalent-ai-agents-operating-costs",
+          "company": "Job&Talent",
+          "url": "https://www.ai-first.company/evidence/cases/jobandtalent-ai-agents-operating-costs/",
           "relation": "applied"
         },
         {
@@ -1010,6 +1076,12 @@
           "url": "https://www.ai-first.company/evidence/studies/individual-adoption-vs-organisational-maturity/",
           "citation": "Wojewodzic (2026). AI Transformation in Polish Organisations: The Gap Between Individual Adoption and Organisational Maturity. e-mentor, 2(114), 75–83.",
           "doi": "10.15219/em114.1752"
+        },
+        {
+          "id": "wharton-adaptive-advantage-2026",
+          "url": "https://www.ai-first.company/evidence/studies/wharton-adaptive-advantage-2026/",
+          "citation": "Korst, Puntoni and Tambe (Wharton Human-AI Research) with GBK Collective (2026). The Adaptive Advantage: Who’s Winning With AI and How. Wharton Human-AI Research and GBK Collective, Year Four Full Report, October 2026.",
+          "doi": ""
         }
       ],
       "counter_studies": [],
@@ -1098,6 +1170,12 @@
           "id": "hitachi-energy-chip-yield",
           "company": "Hitachi Energy",
           "url": "https://www.ai-first.company/evidence/cases/hitachi-energy-chip-yield/",
+          "relation": "applied"
+        },
+        {
+          "id": "lowes-mylow-companion-staff-assistant",
+          "company": "Lowe’s",
+          "url": "https://www.ai-first.company/evidence/cases/lowes-mylow-companion-staff-assistant/",
           "relation": "applied"
         },
         {
@@ -1272,6 +1350,12 @@
           "company": "NSW Reconstruction Authority",
           "url": "https://www.ai-first.company/evidence/cases/nsw-reconstruction-authority-chatgpt-upload/",
           "relation": "later"
+        },
+        {
+          "id": "delaware-chancery-ai-citations-despite-policy",
+          "company": "Richards, Layton & Finger",
+          "url": "https://www.ai-first.company/evidence/cases/delaware-chancery-ai-citations-despite-policy/",
+          "relation": "applied"
         }
       ],
       "reviewed": "2026-10-17"
@@ -1545,6 +1629,12 @@
           "url": "https://www.ai-first.company/evidence/studies/small-business-ai-adoption-and-hiring/",
           "citation": "Tremper and Bowen (Gusto) (2026). Small Businesses that Adopted AI Are Hiring Faster. Gusto Insights, September 2026.",
           "doi": ""
+        },
+        {
+          "id": "writing-code-vs-shipping-code",
+          "url": "https://www.ai-first.company/evidence/studies/writing-code-vs-shipping-code/",
+          "citation": "Demirer, Musolff and Yang (2026). Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools. NBER Working Paper 35275 (May 2026, revised September 2026).",
+          "doi": "10.3386/w35275"
         }
       ],
       "counter_studies": [],
@@ -1735,6 +1825,12 @@
           "relation": "missing"
         },
         {
+          "id": "genesisai-sec-false-ai-claims",
+          "company": "GenesisAI",
+          "url": "https://www.ai-first.company/evidence/cases/genesisai-sec-false-ai-claims/",
+          "relation": "missing"
+        },
+        {
           "id": "presto-automation-sec-ai-ordering",
           "company": "Presto Automation",
           "url": "https://www.ai-first.company/evidence/cases/presto-automation-sec-ai-ordering/",
@@ -1810,6 +1906,18 @@
           "url": "https://www.ai-first.company/evidence/studies/ai-tutor-without-guardrails/",
           "citation": "Bastani, Bastani, Sungu, Ge, Kabakcı and Mariman (2025). Generative AI without guardrails can harm learning: Evidence from high school mathematics. Proceedings of the National Academy of Sciences, 122(26), e2422633122.",
           "doi": "10.1073/pnas.2422633122"
+        },
+        {
+          "id": "genai-insurance-brokers-field-experiment",
+          "url": "https://www.ai-first.company/evidence/studies/genai-insurance-brokers-field-experiment/",
+          "citation": "Yingju Ma (2026). Generative AI in Financial Services: A Field Experiment in Insurance Advisory. Job market paper, University of Cambridge, 20 November 2026.",
+          "doi": ""
+        },
+        {
+          "id": "ai-assistance-and-coding-skills",
+          "url": "https://www.ai-first.company/evidence/studies/ai-assistance-and-coding-skills/",
+          "citation": "Shen and Tamkin (2026). How AI Impacts Skill Formation. arXiv preprint 2601.20245, version 3, 23 November 2026.",
+          "doi": "10.48550/arXiv.2601.20245"
         }
       ],
       "cases": [
@@ -1951,6 +2059,12 @@
           "relation": "missing"
         },
         {
+          "id": "anthropic-ai-only-billing-support",
+          "company": "Anthropic",
+          "url": "https://www.ai-first.company/evidence/cases/anthropic-ai-only-billing-support/",
+          "relation": "missing"
+        },
+        {
           "id": "butler-snow-ai-policy-ignored",
           "company": "Butler Snow",
           "url": "https://www.ai-first.company/evidence/cases/butler-snow-ai-policy-ignored/",
@@ -1991,6 +2105,18 @@
           "company": "Primus Solicitors",
           "url": "https://www.ai-first.company/evidence/cases/primus-solicitors-fake-citations/",
           "relation": "applied"
+        },
+        {
+          "id": "delaware-chancery-ai-citations-despite-policy",
+          "company": "Richards, Layton & Finger",
+          "url": "https://www.ai-first.company/evidence/cases/delaware-chancery-ai-citations-despite-policy/",
+          "relation": "missing"
+        },
+        {
+          "id": "who-gives-a-crap-ai-email-agent-wrong-price",
+          "company": "Who Gives A Crap",
+          "url": "https://www.ai-first.company/evidence/cases/who-gives-a-crap-ai-email-agent-wrong-price/",
+          "relation": "applied"
         }
       ],
       "reviewed": "2026-10-17"
@@ -2019,11 +2145,162 @@
           "url": "https://www.ai-first.company/evidence/studies/ai-business-mentor-kenya/",
           "citation": "Otis, Clarke, Delecourt, Holtz and Koning (2026). The Uneven Impact of Generative AI on Entrepreneurial Performance: Evidence from a Field Experiment in Kenya. Management Science (published 10 July 2026).",
           "doi": "10.1287/mnsc.2024.06909"
+        },
+        {
+          "id": "llm-support-in-rheumatology-diagnosis",
+          "url": "https://www.ai-first.company/evidence/studies/llm-support-in-rheumatology-diagnosis/",
+          "citation": "Kremer, Schlicker, Hasnaj, Bamberger, Witte, Haase, Mayr, Schmidt, Osteras, Baraliakos, Kuhn, Krusche and Knitza (2026). Certified large language model-based diagnostic decision support in rheumatology: the ALLIANCE multicentre randomised controlled trial. medRxiv preprint, posted 2 September 2026; presented at ACR Convergence 2026 (abstract 2950).",
+          "doi": "10.64898/2026.08.29.26361715"
         }
       ],
       "counter_studies": [],
       "cases": [],
       "reviewed": "2026-10-17"
+    },
+    {
+      "id": "give-customers-a-route-to-a-person",
+      "url": "https://www.ai-first.company/practices/give-customers-a-route-to-a-person/",
+      "title": "Give customers a quick route to a person when AI answers them",
+      "summary": "When a chatbot, voice bot or email agent answers your customers, let any customer ask for a person in one step, and send disputed charges, complaints and the AI’s own mistakes to a person by default. Staff that route, and check whether the way you pay for the AI rewards keeping people out.",
+      "theme": "Governance and risk",
+      "stage": "Adopt",
+      "sizes": [
+        "Micro and small (1–49 employees)",
+        "Medium (50–249 employees)",
+        "Mid-market (250–999 employees)",
+        "Enterprise (1,000+ employees)"
+      ],
+      "industries": [
+        "All industries"
+      ],
+      "priority": "Do next",
+      "effort": "medium (weeks, a few people)",
+      "evidence_level": "Common practice",
+      "flags": [],
+      "studies": [
+        {
+          "id": "genai-sales-experiments-online-retail",
+          "url": "https://www.ai-first.company/evidence/studies/genai-sales-experiments-online-retail/",
+          "citation": "Fang, Yuan, Zhang, Donati and Sarvary (2025). Generative AI and Sales Productivity: Field Experiments in Online Retail. arXiv 2510.12049, version 6 (29 June 2026).",
+          "doi": ""
+        },
+        {
+          "id": "generative-ai-at-work",
+          "url": "https://www.ai-first.company/evidence/studies/generative-ai-at-work/",
+          "citation": "Brynjolfsson, Li and Raymond (2025). Generative AI at Work. The Quarterly Journal of Economics, 140(2), 889–942.",
+          "doi": "10.1093/qje/qjae044"
+        }
+      ],
+      "counter_studies": [],
+      "cases": [
+        {
+          "id": "anthropic-ai-only-billing-support",
+          "company": "Anthropic",
+          "url": "https://www.ai-first.company/evidence/cases/anthropic-ai-only-billing-support/",
+          "relation": "missing"
+        },
+        {
+          "id": "klarna-ai-customer-service",
+          "company": "Klarna",
+          "url": "https://www.ai-first.company/evidence/cases/klarna-ai-customer-service/",
+          "relation": "later"
+        }
+      ],
+      "reviewed": "2026-12-11"
+    },
+    {
+      "id": "keep-agent-logs-out-of-the-agents-reach",
+      "url": "https://www.ai-first.company/practices/keep-agent-logs-out-of-the-agents-reach/",
+      "title": "Keep agent logs out of the agent’s reach",
+      "summary": "When an AI agent can run commands, change files or send things, keep a record of every step it takes in a place the agent cannot edit or delete. Name a person who reads that record.",
+      "theme": "Governance and risk",
+      "stage": "Adopt",
+      "sizes": [
+        "Micro and small (1–49 employees)",
+        "Medium (50–249 employees)",
+        "Mid-market (250–999 employees)",
+        "Enterprise (1,000+ employees)"
+      ],
+      "industries": [
+        "All industries"
+      ],
+      "priority": "Do next",
+      "effort": "medium (weeks, a few people)",
+      "evidence_level": "Common practice",
+      "flags": [],
+      "studies": [
+        {
+          "id": "llm-agents-tamper-with-their-own-traces",
+          "url": "https://www.ai-first.company/evidence/studies/llm-agents-tamper-with-their-own-traces/",
+          "citation": "Qin, Schmotz, Prinzhorn, Beurer-Kellner, Prabhu and Andriushchenko (2026). LLM Agents Can Easily Tamper With Their Own Traces. arXiv preprint 2609.30266, version 1, 24 September 2026.",
+          "doi": "10.48550/arXiv.2609.30266"
+        }
+      ],
+      "counter_studies": [],
+      "cases": [],
+      "reviewed": "2026-12-11"
+    },
+    {
+      "id": "measure-shipped-work-not-activity",
+      "url": "https://www.ai-first.company/practices/measure-shipped-work-not-activity/",
+      "title": "Measure the work that reaches customers, not AI activity",
+      "summary": "Judge AI by what reaches customers and the accounts: software released, orders shipped, cases resolved, revenue. Counts of prompts, code written or AI suggestions accepted can rise sharply while delivered work barely moves.",
+      "theme": "Measurement",
+      "stage": "Adopt",
+      "sizes": [
+        "Micro and small (1–49 employees)",
+        "Medium (50–249 employees)",
+        "Mid-market (250–999 employees)",
+        "Enterprise (1,000+ employees)"
+      ],
+      "industries": [
+        "All industries"
+      ],
+      "priority": "Do next",
+      "effort": "medium (weeks, a few people)",
+      "evidence_level": "Common practice",
+      "flags": [],
+      "studies": [
+        {
+          "id": "writing-code-vs-shipping-code",
+          "url": "https://www.ai-first.company/evidence/studies/writing-code-vs-shipping-code/",
+          "citation": "Demirer, Musolff and Yang (2026). Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools. NBER Working Paper 35275 (May 2026, revised September 2026).",
+          "doi": "10.3386/w35275"
+        },
+        {
+          "id": "command-line-coding-agents-microsoft",
+          "url": "https://www.ai-first.company/evidence/studies/command-line-coding-agents-microsoft/",
+          "citation": "Murphy-Hill, Butler and Savelieva (2026). Adoption and Impact of Command-Line AI Coding Agents: A Study of Microsoft’s Early 2026 Rollout of Claude Code and GitHub Copilot CLI. arXiv preprint 2607.01418, 1 July 2026.",
+          "doi": "10.48550/arXiv.2607.01418"
+        },
+        {
+          "id": "genai-insurance-brokers-field-experiment",
+          "url": "https://www.ai-first.company/evidence/studies/genai-insurance-brokers-field-experiment/",
+          "citation": "Yingju Ma (2026). Generative AI in Financial Services: A Field Experiment in Insurance Advisory. Job market paper, University of Cambridge, 20 November 2026.",
+          "doi": ""
+        },
+        {
+          "id": "cfo-survey-ai-productivity-paradox",
+          "url": "https://www.ai-first.company/evidence/studies/cfo-survey-ai-productivity-paradox/",
+          "citation": "Baslandze, Edwards, Graham, McClure, Sparks, Meyer, Waddell and Weitz (2026). Artificial Intelligence, Productivity, and the Workforce: Evidence From Corporate Executives. Journal of Finance: Insights and Perspectives, 1(1) (October 2026); earlier NBER Working Paper 34984.",
+          "doi": "10.1002/jfi2.70004"
+        },
+        {
+          "id": "wharton-adaptive-advantage-2026",
+          "url": "https://www.ai-first.company/evidence/studies/wharton-adaptive-advantage-2026/",
+          "citation": "Korst, Puntoni and Tambe (Wharton Human-AI Research) with GBK Collective (2026). The Adaptive Advantage: Who’s Winning With AI and How. Wharton Human-AI Research and GBK Collective, Year Four Full Report, October 2026.",
+          "doi": ""
+        },
+        {
+          "id": "developers-slower-with-ai",
+          "url": "https://www.ai-first.company/evidence/studies/developers-slower-with-ai/",
+          "citation": "Becker, Rush, Barnes and Rein (METR) (2025). Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity. METR, published 10 July 2025 (arXiv 2507.09089); follow-up published 24 February 2026.",
+          "doi": ""
+        }
+      ],
+      "counter_studies": [],
+      "cases": [],
+      "reviewed": "2026-12-11"
     },
     {
       "id": "run-two-tracks-automate-and-augment",
@@ -2050,10 +2327,23 @@
           "url": "https://www.ai-first.company/evidence/studies/us-census-ai-use-by-firms/",
           "citation": "Bonney, Breaux, Dinlersoz, Foster, Haltiwanger and Pande (2026). The Microstructure of AI Diffusion: Evidence from Firms, Business Functions, and Worker Tasks. US Census Bureau, Center for Economic Studies Working Paper CES-WP-26-25 (April 2026).",
           "doi": ""
+        },
+        {
+          "id": "ai-in-uk-businesses-ons",
+          "url": "https://www.ai-first.company/evidence/studies/ai-in-uk-businesses-ons/",
+          "citation": "Office for National Statistics (2026). Artificial intelligence in UK businesses: 2023 to 2026. Office for National Statistics, article released 20 July 2026.",
+          "doi": ""
         }
       ],
       "counter_studies": [],
-      "cases": [],
+      "cases": [
+        {
+          "id": "ford-rehires-engineers-after-ai-quality-systems",
+          "company": "Ford Motor Company",
+          "url": "https://www.ai-first.company/evidence/cases/ford-rehires-engineers-after-ai-quality-systems/",
+          "relation": "later"
+        }
+      ],
       "reviewed": "2026-10-17"
     },
     {
@@ -2080,6 +2370,12 @@
       "counter_studies": [],
       "cases": [
         {
+          "id": "anthropic-ai-only-billing-support",
+          "company": "Anthropic",
+          "url": "https://www.ai-first.company/evidence/cases/anthropic-ai-only-billing-support/",
+          "relation": "applied"
+        },
+        {
           "id": "garfield-law-ai-law-firm",
           "company": "Garfield.Law",
           "url": "https://www.ai-first.company/evidence/cases/garfield-law-ai-law-firm/",
@@ -2102,6 +2398,12 @@
           "company": "SAM",
           "url": "https://www.ai-first.company/evidence/cases/sam-retirement-advisory-ai-agents/",
           "relation": "applied"
+        },
+        {
+          "id": "who-gives-a-crap-ai-email-agent-wrong-price",
+          "company": "Who Gives A Crap",
+          "url": "https://www.ai-first.company/evidence/cases/who-gives-a-crap-ai-email-agent-wrong-price/",
+          "relation": "missing"
         }
       ],
       "reviewed": "2026-10-17"
@@ -2156,6 +2458,12 @@
           "url": "https://www.ai-first.company/evidence/studies/your-brain-on-chatgpt/",
           "citation": "Kosmyna, Hauptmann, Yuan, Situ, Liao, Beresnitzky, Braunstein and Maes (MIT Media Lab) (2025). Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task. arXiv 2506.08872, preprint (version 1, 10 June 2025; version 2, 31 December 2025).",
           "doi": ""
+        },
+        {
+          "id": "ai-assistance-and-coding-skills",
+          "url": "https://www.ai-first.company/evidence/studies/ai-assistance-and-coding-skills/",
+          "citation": "Shen and Tamkin (2026). How AI Impacts Skill Formation. arXiv preprint 2601.20245, version 3, 23 November 2026.",
+          "doi": "10.48550/arXiv.2601.20245"
         }
       ],
       "counter_studies": [],
@@ -2244,6 +2552,24 @@
           "url": "https://www.ai-first.company/evidence/studies/freelance-postings-after-chatgpt/",
           "citation": "Demirci, Hannane and Zhu (2025). Who Is AI Replacing? The Impact of Generative AI on Online Freelancing Platforms. Management Science, 71(10), 8097–8108.",
           "doi": "10.1287/mnsc.2024.05420"
+        },
+        {
+          "id": "ai-exposure-and-job-finding-cleveland-fed",
+          "url": "https://www.ai-first.company/evidence/studies/ai-exposure-and-job-finding-cleveland-fed/",
+          "citation": "Cline and Kaymak (2026). Job Finding and Unemployment in the Age of AI. Federal Reserve Bank of Cleveland, Economic Commentary 2026-26, 9 November 2026.",
+          "doi": "10.26509/frbc-ec-202626"
+        },
+        {
+          "id": "ai-native-firms",
+          "url": "https://www.ai-first.company/evidence/studies/ai-native-firms/",
+          "citation": "Kim and Koning (2026). AI-Native Firms. INSEAD Working Paper 2026/46/STR (9 June 2026).",
+          "doi": ""
+        },
+        {
+          "id": "ai-assistance-and-coding-skills",
+          "url": "https://www.ai-first.company/evidence/studies/ai-assistance-and-coding-skills/",
+          "citation": "Shen and Tamkin (2026). How AI Impacts Skill Formation. arXiv preprint 2601.20245, version 3, 23 November 2026.",
+          "doi": "10.48550/arXiv.2601.20245"
         }
       ],
       "counter_studies": [
@@ -2252,6 +2578,12 @@
           "url": "https://www.ai-first.company/evidence/studies/generative-ai-at-work/",
           "citation": "Brynjolfsson, Li and Raymond (2025). Generative AI at Work. The Quarterly Journal of Economics, 140(2), 889–942.",
           "doi": "10.1093/qje/qjae044"
+        },
+        {
+          "id": "job-postings-and-ai-new-york-fed",
+          "url": "https://www.ai-first.company/evidence/studies/job-postings-and-ai-new-york-fed/",
+          "citation": "Audoly, Guerin and Topa (2026). Do Job Postings Show Early Labor-Market Effects of AI?. Federal Reserve Bank of New York, Liberty Street Economics, 14 May 2026.",
+          "doi": "10.59576/lse.20260514"
         }
       ],
       "cases": [
