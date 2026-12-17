@@ -1235,7 +1235,7 @@
       "verdict": "Needs correcting",
       "summary": "The numbers are in Challenger’s November 2026 report: employers cited AI for 20,992 of 75,321 announced job cuts, or 28%, and for 142,393 from January to November. They are cuts that companies announced, some planned to run until 2030, not layoffs that happened in the month. Challenger files each cut under one reason and counts it as AI whenever AI is mentioned, so the figure records the reasons employers gave.",
       "correct": "In its November 2026 report, the outplacement firm Challenger, Gray & Christmas counted 75,321 job cuts announced by US-based employers. AI was the reason given for 20,992 of them (28%), and for 142,393 (about 21%) of the 692,510 announced from January to November. Challenger counts a cut as AI when the employer mentions AI, even if “there may be other reasons at play”, so these are employers’ stated reasons for planned cuts, not a measure of jobs lost to AI.",
-      "figure_kind": "Company statement",
+      "figure_kind": "Taken from company announcements",
       "scope": "Job cuts that US-based employers announced in November 2026 (and January to November 2026), each filed under the reason the employer gave. A count of announced plans and stated reasons, not of jobs lost or of what caused the cuts.",
       "published_by": [
         "Challenger, Gray & Christmas"
@@ -1681,7 +1681,7 @@
       "verdict": "Needs correcting",
       "summary": "Two different BCG publications get mixed up. The AI Maturity Matrix rates national economies. The company figures come from a separate executive survey, and the tool behind it is not public.",
       "correct": "BCG’s AI Maturity Matrix (November 2024) assesses 73 economies, not companies. Separately, BCG’s 2024 survey of 1,000 executives in 59 countries found that 26% of companies had the capabilities to move beyond proofs of concept and generate tangible value from AI.",
-      "figure_kind": "Framework or commentary",
+      "figure_kind": "No number: framework or commentary",
       "scope": "",
       "published_by": [
         "Boston Consulting Group"
@@ -2622,7 +2622,7 @@
       "verdict": "Confirmed",
       "summary": "The model exists as described: 24 dimensions, five levels, built from interviews with more than 90 specialists. One limit: it covers responsible AI only, not AI readiness in general.",
       "correct": "Microsoft Research’s Responsible AI Maturity Model (Vorvoreanu and colleagues, 2023) describes 24 dimensions of responsible AI practice, each at five levels from Latent to Leading. It is a planning framework for responsible AI, not a measure of general AI readiness.",
-      "figure_kind": "Framework or commentary",
+      "figure_kind": "No number: framework or commentary",
       "scope": "Responsible AI practice only. It does not measure AI readiness or AI maturity in general, and no published study has tested it as a measure.",
       "published_by": [
         "Microsoft Research"
@@ -2777,7 +2777,7 @@
       "verdict": "No support found",
       "summary": "The page cited is a collection of short articles with no single author or date. It says cultural, organizational and technical shifts are all needed. It does not say that culture is the main barrier.",
       "correct": "MIT Sloan Management Review’s collection “The Path to Digital Transformation” says that “a variety of cultural, organizational, and technical shifts need to take place” as companies build digital capabilities. It does not rank them. For evidence that people-related barriers weigh most, cite a study that measured it.",
-      "figure_kind": "Framework or commentary",
+      "figure_kind": "No number: framework or commentary",
       "scope": "",
       "published_by": [
         "MIT Sloan Management Review"
@@ -2805,7 +2805,7 @@
       "verdict": "No support found",
       "summary": "The sentence is in a 2024 RAND report, but RAND did not measure it. RAND introduces it with “By some estimates” and cites two magazine articles. Neither article names a source, so the trail ends without an original figure.",
       "correct": "RAND’s 2024 report on why AI projects fail did not measure a failure rate. It interviewed 65 experienced data scientists and engineers between August and December 2023, and named five root causes, the first being that people misunderstand or miscommunicate what problem the AI should solve. The “more than 80 percent” figure in its introduction rests on a Fortune article that names no source for it.",
-      "figure_kind": "Unsourced estimate",
+      "figure_kind": "No traceable method",
       "scope": "",
       "published_by": [
         "RAND Corporation"
